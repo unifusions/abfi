@@ -15,7 +15,10 @@ use App\Http\Controllers\DashboardController;
 
 
 use App\Http\Controllers\Frontend\AboutController;
+use App\Http\Controllers\Frontend\ContactController;
+use App\Http\Controllers\Frontend\EventController;
 use App\Http\Controllers\Frontend\FooterController;
+use App\Http\Controllers\Frontend\GalleryController;
 use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\Frontend\RulesController;
 use Illuminate\Support\Facades\Route;
@@ -29,11 +32,19 @@ Route::controller(AboutController::class)->group(function () {
     Route::get('/people', 'people')->name('people');
 
 });
+Route::get('events', EventController::class)->name('events');
+Route::get('gallery', GalleryController::class)->name('gallery');
+Route::get('contact-us', [ContactController::class, 'index'])->name('contact');
+Route::controller(FooterController::class)->group(function () {
+    Route::get('/constitution', 'constitution')->name('constitution');
+    Route::get('/certificate-of-registration', 'cor')->name('cor');
+    Route::get('/financial-audits', 'audit')->name('audit');
+    Route::get('/election-result', 'electionresult')->name('election');
 
-Route::controller(FooterController::class)->group(function (){
-Route::get('/constitution', 'constitution')->name('constitution');
-Route::get('/certificate-of-registration', 'cor')->name('cor');
-Route::get('/financial-audits', 'audit')->name('audit');
+    Route::get('/anti-doping', 'antidoping')->name('antidoping');
+    Route::get('/selection-process', 'selectionprocess')->name('selectionprocess');
+    Route::get('/privacy-policy', 'privacy')->name('privacy');
+    Route::get('/terms-of-service', 'tos')->name('tos');
 });
 
 
@@ -49,7 +60,7 @@ Route::get('/under-construction', function () {
 
 Route::get('/verify/{token}', [QrcodeVerificationController::class, 'verify'])->name('qr.verify');
 
- 
+
 Route::middleware(['auth', 'verified'])->group(function () {
 
     // Route::get('/test-notification', [TestNotificationController::class, 'index']);

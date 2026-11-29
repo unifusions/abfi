@@ -21,6 +21,7 @@ class RulesController extends Controller
 {
     public function index()
     {
+        return view('under-construction');
         return view('static.rules.index', [
             'categories' => $this->getCategories(),
         ]);

@@ -164,11 +164,11 @@
         ],
        
        
-        ['label' => 'Rules', 'href' => "#" , 'active' => 'rules'],
-        ['label' => 'Events', 'href' => "#", 'active' => 'events' ],
-        ['label' => 'Schedule', 'href' => "#", 'active' => 'rules'],
-        ['label' => 'Information', 'href' => "#", 'active' => 'rules'],
-        ['label' => 'Downloads', 'href' => "#", 'active' => 'rules'],
+        ['label' => 'Rules', 'href' => route('rules.index') , 'active' => 'rules.*'],
+        ['label' => 'Events', 'href' => route('events'), 'active' => 'events' ],
+       
+        ['label' => 'Gallery', 'href' => route('gallery'), 'active' => 'gallery'],
+        // ['label' => 'Downloads', 'href' => "#", 'active' => 'rules'],
     ];
 
 @endphp
@@ -182,16 +182,16 @@
             <div class="flex items-center justify-between gap-4   ">
                 <div class="flex items-center max-w-96">
 
-                    <img alt="ABFI Logo" class="h-20 w-auto  " src={{asset("/images/logo.png")}} />
+                    <img alt="ABFI Logo" class="h-20 w-auto me-5 " src={{asset("/images/logo.png")}} />
 
 
                     <span
                         class="font-headline-md text-headline-md font-bold text-on-primary dark:text-primary-fixed hidden md:block">Amateur
                         Baseball Federation of India</span>
                 </div>
-                <div>
+                <!-- <div>
                     <img alt="ABFI Logo" class="h-20 w-auto" src="/images/second_logo.png" />
-                </div>
+                </div> -->
             </div>
             <div class="hidden lg:flex items-center gap-6 me-6">
                 
@@ -215,7 +215,7 @@
                 @endforeach
 
             </div>
-            <a hre="#"
+            <a href={{ route('contact') }}
                 class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-lg text-label-lg hover:scale-105 active:scale-95 transition-transform uppercase tracking-wider font-bold">
                 Contact Us
             </a>
@@ -272,16 +272,18 @@
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('constitution') }} target="_blank">Constitution</a></li>
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('affiliate') }}>Affiliated Units</a></li>
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{route('cor')}}>Certification of Registration</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{route('audit')}}>Audit Account</a></li>
                     </ul>
                 </div>
                 <!-- Legal Links -->
                 <div>
                     <h5 class="font-label-lg text-label-lg text-on-tertiary mb-6 font-bold uppercase">Quick Links</h5>
                     <ul class="space-y-3 font-body-md text-body-md opacity-70">
-                        <li><a class="hover:text-secondary-fixed transition-colors" href="#">Anti-Doping Rules</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href="#">Selection Process</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('election') }} target="_blank">Election Result</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('antidoping') }}>Anti-Doping Rules</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('selectionprocess') }}>Selection Process</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('privacy') }}>Privacy Policy</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('tos') }}>Terms of Service</a></li>
                     </ul>
                 </div>
                 <!-- Contact -->
@@ -316,13 +318,13 @@
         </div>
     </footer>
     <!-- FAB for quick contact -->
-    <button
+    <!-- <button
         class="fixed bottom-8 right-8 w-16 h-16 bg-secondary text-on-secondary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-transform z-40 group">
         <span class="material-symbols-outlined text-3xl">mail</span>
         <span
             class="absolute right-full mr-4 bg-primary text-on-primary px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap text-label-lg">Contact
             Us</span>
-    </button>
+    </button> -->
     <script>
         // Simple scroll interaction for navbar
         window.addEventListener('scroll', () => {
