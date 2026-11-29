@@ -134,6 +134,8 @@
             box-shadow: 0 12px 24px -8px rgba(0, 22, 56, 0.15);
         }
     </style>
+
+<link rel="icon" href="/favicon.ico" sizes="any">
 </head>
 
 <body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
