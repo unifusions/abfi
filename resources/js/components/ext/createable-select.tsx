@@ -45,7 +45,7 @@ export default function CreatableSelect({
     // Close dropdown when clicking outside
     useEffect(() => {
         const listener = (e) => {
-             e.preventDefault(); 
+            //  e.preventDefault(); 
             if (!wrapperRef.current?.contains(e.target)) {
                 setOpen(false);
             }

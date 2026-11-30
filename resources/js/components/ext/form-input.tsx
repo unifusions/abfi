@@ -21,7 +21,8 @@ type Props = {
     onChange?: React.ChangeEventHandler<HTMLInputElement>;
 
 }
-export default function FormInput({ id, name, type = "text", layout = "col", label, className, placeholder, labelRequired = false, hasError, value, disabled = false, ...props }: Props) {
+export default function FormInput({ id, name, type = "text", layout = "col", label, className,onChange,
+     placeholder, labelRequired = false, hasError, value, disabled = false, ...props }: Props) {
     return (
         <div className="flex flex-col gap-1.5  w-full">
             {label &&
@@ -36,6 +37,7 @@ export default function FormInput({ id, name, type = "text", layout = "col", lab
                 name={name}
                 type={type}
                 value={value}
+                onChange={onChange}
                 className={cn('block border-0 p-3 w-full', 
                      'bg-surface-container ',
                     'focus:ring-2 focus:ring-primary/20 placeholder:text-outline/60 transition-all', className,
@@ -47,7 +49,7 @@ export default function FormInput({ id, name, type = "text", layout = "col", lab
                 }
 
                 placeholder={placeholder}
-                {...(disabled && { "disabled": true })}
+                // {...(disabled && { "disabled": true })}
                 {...props}
             />
 

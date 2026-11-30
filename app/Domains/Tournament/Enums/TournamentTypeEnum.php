@@ -14,11 +14,11 @@ enum TournamentTypeEnum: string
 
     public function name(){
          return match ($this) {
-            self::SUB_JUNIORS => 'Sub Juniors - U 15 National Championship',
-            self::JUNIORS => 'Juniors - U 17 National Championship',
-            self::SENIORS => 'Seniors National Championship',
-            self::ZONE => 'Zonal Championship',
-            self::FEDERATION_CUP => 'National Federation Cup',
+            self::SUB_JUNIORS => 'Sub Juniors - U 15 National Championship ',
+            self::JUNIORS => 'Juniors - U 17 National Championship ',
+            self::SENIORS => 'Seniors National Championship ',
+            self::ZONE => 'Inter Zonal Championship ',
+            self::FEDERATION_CUP => 'Federation Cup ',
 
         };
     }
@@ -73,8 +73,8 @@ enum TournamentTypeEnum: string
                 ['gender' => 'women', 'category' => 'Senior'],
             ],
             self::ZONE => [
-                ['gender' => 'boys', 'category' => 'U15'],
-                ['gender' => 'girls', 'category' => 'U15'],
+                ['gender' => 'men', 'category' => 'U17'],
+                ['gender' => 'women', 'category' => 'U17'],
             ],
             self::FEDERATION_CUP => [
                 ['gender' => 'men', 'category' => 'Senior'],
