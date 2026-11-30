@@ -7,7 +7,7 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>{{  $title ?? 'Amateur Baseball Federation of India' }}</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries,typography"></script>
- 
+
 
 
     <link
@@ -137,36 +137,35 @@
             transform: translateY(-4px);
             box-shadow: 0 12px 24px -8px rgba(0, 22, 56, 0.15);
         }
-
-      
-
-    
     </style>
 
-<link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.ico" sizes="any">
 </head>
 
 @php
 
     $navItems = [
-   ['label' => 'Home', 'href' => route('home') , 'active' => 'home'],
+        ['label' => 'Home', 'href' => route('home'), 'active' => 'home'],
         [
             'label' => 'About',
             'active' => ['history*', 'affiliate*', 'people'],
             'children' => [
-                ['label' => 'History','href' => route('history'),'active' => 'history',],
-              
-                
-                 ['label' => 'Our People', 'href' => route('people'), 'active'=>'people'],
-                 ['label' => 'Affiliated Units','href' => route('affiliate'),'active' => 'affiliate',
+                ['label' => 'History', 'href' => route('history'), 'active' => 'history',],
+
+
+                ['label' => 'Our People', 'href' => route('people'), 'active' => 'people'],
+                [
+                    'label' => 'Affiliated Units',
+                    'href' => route('affiliate'),
+                    'active' => 'affiliate',
                 ],
             ],
         ],
-       
-       
-        ['label' => 'Rules', 'href' => route('rules.index') , 'active' => 'rules.*'],
-        ['label' => 'Events', 'href' => route('events'), 'active' => 'events' ],
-       
+
+
+        ['label' => 'Rules', 'href' => route('rules.index'), 'active' => 'rules.*'],
+        ['label' => 'Events', 'href' => route('events'), 'active' => 'events'],
+
         ['label' => 'Gallery', 'href' => route('gallery'), 'active' => 'gallery'],
         // ['label' => 'Downloads', 'href' => "#", 'active' => 'rules'],
     ];
@@ -180,37 +179,38 @@
 
         <div class="flex  justify-between items-center   py-4  mx-auto ">
             <div class="flex items-center justify-between gap-4   ">
-                <div class="flex items-center max-w-96">
 
-                    <img alt="ABFI Logo" class="h-20 w-auto me-5 " src={{asset("/images/logo.png")}} />
+                <a href="/">
+                    <div class="flex items-center max-w-96">
+                        <img alt="ABFI Logo" class="h-20 w-auto me-5 " src={{asset("/images/logo.png")}} />
 
 
-                    <span
-                        class="font-headline-md text-headline-md font-bold text-on-primary dark:text-primary-fixed hidden md:block">Amateur
-                        Baseball Federation of India</span>
-                </div>
-                <!-- <div>
-                    <img alt="ABFI Logo" class="h-20 w-auto" src="/images/second_logo.png" />
-                </div> -->
+                        <span
+                            class="font-headline-md text-headline-md font-bold text-on-primary dark:text-primary-fixed hidden md:block">Amateur
+                            Baseball Federation of India</span>
+                    </div>
+                </a>
+
+
             </div>
             <div class="hidden lg:flex items-center gap-6 me-6">
-                
 
 
-               
+
+
 
                 @foreach($navItems as $item)
                     @if(isset($item['children']))
                         <x-nav-dropdown :label="$item['label']" :active="request()->routeIs($item['active'])">
                             @foreach($item['children'] as $child)
-                                <x-nav-dropdown-item :href="$child['href']" :active="request()->routeIs($child['active'])"
-                                   >
+                                <x-nav-dropdown-item :href="$child['href']" :active="request()->routeIs($child['active'])">
                                     {{ $child['label'] }}
                                 </x-nav-dropdown-item>
                             @endforeach
                         </x-nav-dropdown>
                     @else
-                        <x-nav-link :href="$item['href']" :label="$item['label']"  :active="request()->routeIs($item['active'])"/>
+                        <x-nav-link :href="$item['href']" :label="$item['label']"
+                            :active="request()->routeIs($item['active'])" />
                     @endif
                 @endforeach
 
@@ -231,11 +231,11 @@
             </div>
             <div class="max-w-container-max mx-auto relative z-10">
                 @if(isset($preTitle))
-                <div
-                    class="inline-flex items-center gap-2 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm mb-stack-md">
+                    <div
+                        class="inline-flex items-center gap-2 bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm mb-stack-md">
 
-                    {{$preTitle ?? ''}}
-                </div>
+                        {{$preTitle ?? ''}}
+                    </div>
                 @endif
                 <h1 class="font-display-lg text-display-lg mb-stack-sm text-on-tertiary">{{ $title ?? ''}}</h1>
                 <p class="font-body-lg text-body-lg text-on-tertiary/80 max-w-2xl">
@@ -252,7 +252,8 @@
             <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-16">
                 <!-- Brand Info -->
                 <div class="md:col-span-1">
-                    <div class="font-headline-sm text-headline-sm font-black text-on-tertiary mb-6">ABFI</div>
+                    <img alt="ABFI Logo" class="w-16 h-16 mb-4" src={{asset("/images/logo.png")}} />
+
                     <p class="font-body-md text-body-md opacity-70 mb-8">Dedicated to promoting, regulating and
                         developing baseball in India since 1983.</p>
                     <div class="flex gap-4">
@@ -269,21 +270,30 @@
                     <h5 class="font-label-lg text-label-lg text-on-tertiary mb-6 font-bold uppercase">Federation</h5>
                     <ul class="space-y-3 font-body-md text-body-md opacity-70">
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('history') }}>History</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('constitution') }} target="_blank">Constitution</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('constitution') }}
+                                target="_blank">Constitution</a></li>
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('affiliate') }}>Affiliated Units</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{route('cor')}}>Certification of Registration</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{route('audit')}}>Audit Account</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{route('cor')}}>Certification
+                                of Registration</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{route('audit')}}>Audit
+                                Account</a></li>
                     </ul>
                 </div>
                 <!-- Legal Links -->
                 <div>
                     <h5 class="font-label-lg text-label-lg text-on-tertiary mb-6 font-bold uppercase">Quick Links</h5>
                     <ul class="space-y-3 font-body-md text-body-md opacity-70">
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('election') }} target="_blank">Election Result</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('election') }}
+                                target="_blank">Election Result</a></li>
                         <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('antidoping') }}>Anti-Doping Rules</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('selectionprocess') }}>Selection Process</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('privacy') }}>Privacy Policy</a></li>
-                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('tos') }}>Terms of Service</a></li>
+                     
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('privacy') }}>Privacy
+                                Policy</a></li>
+                        <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('tos') }}>Terms of
+                                Service</a></li>
+
+                                <li><a class="hover:text-secondary-fixed transition-colors" href={{ route('login') }}>Roster Login</a></li>
+ 
                     </ul>
                 </div>
                 <!-- Contact -->
@@ -292,7 +302,7 @@
                     <div class="space-y-4 opacity-70 font-body-md text-body-md">
                         <p class="flex items-start gap-3">
                             <span class="material-symbols-outlined text-secondary">location_on</span>
-                           65 Forest Park, <br/>Bhubaneswar 751009. Odisha
+                            65 Forest Park, <br />Bhubaneswar 751009. Odisha
                         </p>
                         <p class="flex items-center gap-3">
                             <span class="material-symbols-outlined text-secondary">call</span>
@@ -312,7 +322,8 @@
                     of India. All
                     Rights Reserved.</p>
                 <div class="font-label-sm text-label-sm opacity-40">
-                   Powered by <a href="https://unifusions.com?utm_source=baseballindia.com" class="text-red-600">Unifusions.</a>
+                    Powered by <a href="https://unifusions.com?utm_source=baseballindia.com"
+                        class="text-red-600">Unifusions.</a>
                 </div>
             </div>
         </div>

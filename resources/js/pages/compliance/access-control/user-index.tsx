@@ -16,7 +16,7 @@ import TableContainer from "@/components/ext/table-container"
 import { TableBody, TableCell, TableFooter, TableHead, TableRow } from "@/components/ui/table"
 
 export default function UserIndex(
-    { roles, organizations, users }
+    { roles, organizations, users, totalUsers }
 ) {
 
 
@@ -31,7 +31,7 @@ export default function UserIndex(
     const stats = [
         {
             label: 'Total Users',
-            value: users.data.length,
+            value:totalUsers,
             icon: Users
         },
         // {

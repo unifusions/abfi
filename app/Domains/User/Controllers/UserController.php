@@ -30,7 +30,8 @@ class UserController extends Controller
         return inertia('compliance/access-control/user-index', [
             'users' => UserListResource::collection($users),
             'roles' => SelectRoleResource::collection(Role::all()),
-            'organizations' => SelectOrganizationResource::collection(Organization::all()) 
+            'organizations' => SelectOrganizationResource::collection(Organization::all()),
+            'totalUsers' => User::where(['is_super_admin' => false])->count()
         ]);
     }
 

@@ -35,6 +35,8 @@ Route::controller(AboutController::class)->group(function () {
 Route::get('events', EventController::class)->name('events');
 Route::get('gallery', GalleryController::class)->name('gallery');
 Route::get('contact-us', [ContactController::class, 'index'])->name('contact');
+Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
+
 Route::controller(FooterController::class)->group(function () {
     Route::get('/constitution', 'constitution')->name('constitution');
     Route::get('/certificate-of-registration', 'cor')->name('cor');

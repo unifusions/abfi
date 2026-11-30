@@ -64,17 +64,16 @@
                             <h3 class="font-headline-md text-headline-md mb-4">Quick Links</h3>
                             <ul class="space-y-3">
                                 <li><a class="flex items-center justify-between py-2 border-b border-on-primary/20 hover:text-primary-fixed transition-colors"
-                                        href="#"><span>General Election 2025-29</span> <span
+                                        href={{ route('election') }}><span>General Election 2025-29</span> <span
                                             class="material-symbols-outlined text-sm">open_in_new</span></a></li>
                                 <li><a class="flex items-center justify-between py-2 border-b border-on-primary/20 hover:text-primary-fixed transition-colors"
                                         href="#"><span>National Championships</span> <span
                                             class="material-symbols-outlined text-sm">trophy</span></a></li>
                                 <li><a class="flex items-center justify-between py-2 border-b border-on-primary/20 hover:text-primary-fixed transition-colors"
                                         href="#"><span>Join a Team</span> <span
-                                            class="material-symbols-outlined text-sm">group_add</span></a></li>
-                                <li><a class="flex items-center justify-between py-2 hover:text-primary-fixed transition-colors"
-                                        href="#"><span>Training Schedule</span> <span
-                                            class="material-symbols-outlined text-sm">calendar_month</span></a></li>
+                                            class="material-symbols-outlined text-sm">group_add</span></a>
+                                        </li>
+                             
                             </ul>
                         </div>
                         <div class="bg-tertiary text-on-tertiary p-8 rounded-xl flex items-center gap-4">
@@ -93,7 +92,7 @@
         <section class="py-section-padding bg-stadium-gray border-y border-outline-variant/20">
             <div class="max-w-container-max mx-auto px-margin-desktop">
                 <div class="text-center mb-16">
-                    <h2 class="font-headline-lg text-headline-lg text-primary uppercase tracking-tight">The 
+                    <h2 class="font-headline-lg text-headline-lg text-primary uppercase tracking-tight">The
                         Knowledge Base</h2>
                     <div class="w-24 h-1.5 bg-secondary mx-auto mt-4"></div>
                 </div>
@@ -188,8 +187,7 @@
                         <div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 bg-surface-container-high relative">
                             <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                                 data-alt="Professional studio portrait of Mr. M N Krishnamurthy, President of ABFI, a middle-aged man with a authoritative and kind expression, wearing a professional dark suit against a clean studio background. Corporate photography style, high-end lighting with soft shadows, representing institutional trust and leadership for the Amateur Baseball Federation of India."
-                                src={{ asset('images/leadership/pankaj-l-mohanty.jpeg') }}
-                                />
+                                src={{ asset('images/leadership/pankaj-l-mohanty.jpeg') }} />
                             <div
                                 class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
                             </div>
@@ -222,8 +220,7 @@
                     <div class="group">
                         <div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 bg-surface-container-high relative">
                             <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                                data-alt=""
-                                src={{ asset('images/leadership/venkat.jpg') }} />
+                                data-alt="" src={{ asset('images/leadership/venkat.jpg') }} />
                             <div
                                 class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
                             </div>

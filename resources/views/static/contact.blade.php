@@ -30,7 +30,7 @@
                 </div>
               </div>
               <!-- The Form -->
-              <form class="space-y-5" id="abfi-contact-form" onsubmit="event.preventDefault(); showFormSuccess();">
+              <form class="space-y-5" id="abfi-contact-form" action = {{ route('contact.store') }} method="post">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <!-- Full Name -->
                   <div>
@@ -42,7 +42,8 @@
                         class="material-symbols-outlined absolute left-3 top-3 text-outline text-lg pointer-events-none">person</span>
                       <input
                         class="w-full pl-10 pr-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none"
-                        id="full-name" placeholder="e.g. Vikramaditya Singh" required="" type="text">
+                        id="full-name"
+                        name="full_name" placeholder="e.g. Vikramaditya Singh" required="" type="text">
                     </div>
                   </div>
                   <!-- Email Address -->
@@ -56,7 +57,9 @@
                         class="material-symbols-outlined absolute left-3 top-3 text-outline text-lg pointer-events-none">mail</span>
                       <input
                         class="w-full pl-10 pr-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none"
-                        id="email-address" placeholder="officer@statebaseball.in" required="" type="email">
+                        id="email-address"
+                        name="email_address"
+                        placeholder="officer@statebaseball.in" required="" type="email">
                     </div>
                   </div>
                 </div>
@@ -71,7 +74,9 @@
                         class="material-symbols-outlined absolute left-3 top-3 text-outline text-lg pointer-events-none">phone</span>
                       <input
                         class="w-full pl-10 pr-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none"
-                        id="phone-number" placeholder="+91 98765 43210" type="tel">
+                        id="phone-number" 
+                        name="phone_number"
+                        placeholder="+91 98765 43210" type="tel">
                     </div>
                   </div>
                   <!-- Category / Affiliation -->
@@ -83,7 +88,7 @@
                     <div class="relative">
                       <select
                         class="w-full px-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none appearance-none cursor-pointer"
-                        id="affiliation-category" required="">
+                        id="affiliation-category" required="" name="category">
                         <option disabled="" selected="" value="">Select Federation Role...</option>
                         <option value="state">State Association Official</option>
                         <option value="athlete">Athlete / Player</option>
@@ -105,7 +110,7 @@
                   <input
                     class="w-full px-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none"
                     id="subject-field" placeholder="e.g., Sanction letter request for 38th Junior National Championship"
-                    required="" type="text">
+                    required="" type="text" name="subject">
                 </div>
                 <!-- Message Textarea -->
                 <div>
@@ -117,7 +122,7 @@
                   </div>
                   <textarea
                     class="w-full px-3 py-2.5 bg-surface-container-low rounded text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-colors focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none resize-y"
-                    id="message-content"
+                    id="message-content" name="message"
                     placeholder="Provide detailed specifics including affiliation ID, state federation certificate reference, or nature of technical inquiry..."
                     required="" rows="5"></textarea>
                 </div>
