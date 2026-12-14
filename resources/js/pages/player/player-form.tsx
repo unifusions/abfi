@@ -54,7 +54,7 @@ export default function PlayerForm({
                         <FormInput
                             label="First Name"
                             id="first_name"
-                            placeholder="e.g., Juan Rivera"
+                            placeholder="e.g., Aarav "
                             onChange={(e) => setData('first_name', e.target.value)}
                             labelRequired
                             value={data.first_name}
@@ -64,8 +64,8 @@ export default function PlayerForm({
 
                         <FormInput
                             label="Middle Name"
-                            id="first_name"
-                            placeholder="e.g., Juan Rivera"
+                            id="middle_name"
+                            placeholder="e.g., Rohan"
                             onChange={(e) => setData('middle_name', e.target.value)}
                             value={data.middle_name}
                             hasError={errors.middle_name}
@@ -73,9 +73,9 @@ export default function PlayerForm({
                         <FormInput
                             label="Last Name"
                             id="last_name"
-                            placeholder="e.g., Juan Rivera"
+                            placeholder="e.g., Sharma"
                             onChange={(e) => setData('last_name', e.target.value)}
-                            labelRequired
+                            
                             value={data.last_name}
                             hasError={errors.last_name}
 
@@ -86,7 +86,7 @@ export default function PlayerForm({
                                 label="Father's  Name"
                                 id="fathers_name"
 
-                                placeholder="e.g., Juan Rivera"
+                                placeholder="e.g., Ashok Sharma"
                                 labelRequired
                                 value={data.father_name}
                                 onChange={(e) => setData('father_name', e.target.value)}

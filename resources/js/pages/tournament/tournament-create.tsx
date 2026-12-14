@@ -107,7 +107,7 @@ export default function TournamentCreate({ types, states, organizations, categor
 
         setData((prev) => ({
             ...prev,
-            name: `${tournamentType?.name ?? ''} ${genderString}`.trim(),
+            name: `${tournamentType?.name ?? ''} ${genderString}`.trim(), 
             category_id: finalCat?.value ?? prev.category_id,
             competition_type: nextCompetitionType,
             tournament_type: tournamentType?.type ?? prev.tournament_type,

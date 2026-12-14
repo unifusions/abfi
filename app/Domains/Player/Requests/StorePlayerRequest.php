@@ -21,7 +21,7 @@ class StorePlayerRequest extends FormRequest
             
             'first_name' => ['required','string', 'max:255'],
             'middle_name' => [ 'nullable'],
-            'last_name' => ['required','string', 'max:255'],
+            'last_name' => ['nullable','string', 'max:255'],
             'father_name' => ['required','string'],
             'player_positions' => ['required','array'],
             'player_positions.*' => [
