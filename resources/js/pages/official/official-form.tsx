@@ -35,12 +35,12 @@ const MARITALOPTIONS = [{
 ];
 
 const OFFICIALOPTIONS = [{
-    label: 'State Official',
-    value: 'state'
+    label: 'Umpire',
+    value: 'umpire'
 },
 {
-    label: 'Tournament Official',
-    value: 'tournament'
+    label: 'Scorer',
+    value: 'scorer'
 },
 {
     label: 'Roster Manager',
@@ -58,16 +58,16 @@ const OFFICIALOPTIONS = [{
 
 export default function OfficialForm(
     { data, setData, errors, handleSubmit,
-        organizations, can_select_organization, states, profilePhoto= null, editMode = false
+        organizations, can_select_organization, states, profilePhoto = null, editMode = false
     }
 ) {
-     const [photo, setPhoto] = useState<UploadedMedia | null>(
+    const [photo, setPhoto] = useState<UploadedMedia | null>(
         profilePhoto
-        ? {
-            id: profilePhoto.id,
-            url: profilePhoto.url,
-        }
-        : null);
+            ? {
+                id: profilePhoto.id,
+                url: profilePhoto.url,
+            }
+            : null);
     return (
         <form onSubmit={handleSubmit}>
             <div className="lg:col-span-9 md:col-span-6 space-y-6">
@@ -78,14 +78,14 @@ export default function OfficialForm(
                     <div className="grid grid-cols-1 lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-2 gap-6">
                         <div>
 
-                                                        <ProfileUploader
-                                                            value={photo}
-                                                            onChange={(media) => {
-                                                                setPhoto(media);
-                                                                setData("media_id", media?.id ?? "");
-                                                            }}
-                                                        />
-                            
+                            <ProfileUploader
+                                value={photo}
+                                onChange={(media) => {
+                                    setPhoto(media);
+                                    setData("media_id", media?.id ?? "");
+                                }}
+                            />
+
                         </div>
                         <div className="col-span-3 grid grid-cols-3 gap-6">
 
@@ -113,7 +113,7 @@ export default function OfficialForm(
                                 id="last_name"
                                 placeholder="e.g., Sharma"
                                 onChange={(e) => setData('last_name', e.target.value)}
-                                labelRequired
+                                 
                                 value={data.last_name}
                                 hasError={errors.last_name}
 
@@ -203,19 +203,19 @@ export default function OfficialForm(
 
 
 
-                             <FormCombobox
-                                                            label="Association / Organization"
-                        
-                                                            labelRequired={true}
-                        
-                                                            placeholder="Assoction Official Belongs to"
-                                                            value={data.organization_id}
-                                                            options={organizations}
-                                                            onValueChange={(val) => setData('organization_id', val)}
-                                                            hasError={errors.organization_id}
-                                                            disabled={!can_select_organization ||editMode}
-                                                      
-                                                      />
+                            <FormCombobox
+                                label="Association / Organization"
+
+                                labelRequired={true}
+
+                                placeholder="Assoction Official Belongs to"
+                                value={data.organization_id}
+                                options={organizations}
+                                onValueChange={(val) => setData('organization_id', val)}
+                                hasError={errors.organization_id}
+                                disabled={!can_select_organization || editMode}
+
+                            />
 
 
                             <FormSelect items={bloodgroups}
@@ -339,7 +339,7 @@ export default function OfficialForm(
                                 labelRequired={true}
                                 onValueChange={(val) => setData('state_id', val)}
                                 hasError={errors.state_id}
-                                                        />
+                            />
 
 
                             <FormInput
@@ -356,7 +356,9 @@ export default function OfficialForm(
                         </div>
                     </FormCard>
                 </div>
- <FormCard title="Bank Details" >
+
+                {(data.type === 'umpire' || data.type === 'scorer' )&&
+                    <FormCard title="Bank Details" >
                         <div className="grid grid-cols-3  gap-6">
 
                             <FormInput
@@ -371,14 +373,15 @@ export default function OfficialForm(
                                 onChange={(e) => setData('account_bank_name', e.target.value)}
                                 hasError={errors.account_bank_name}
                             />
+                           
 
 
                             <FormInput
                                 label="Account Number"
                                 id="account_number"
-                              
-                               
-                             
+
+
+
                                 labelRequired={true}
 
                                 value={data.account_number}
@@ -387,13 +390,13 @@ export default function OfficialForm(
                             />
 
 
-                             
- 
+
+
 
                             <FormInput
                                 label="IFSC Code"
                                 id="account_ifsc_code"
-                             labelRequired={true}
+                                labelRequired={true}
                                 placeholder=""
                                 type="text"
                                 value={data.account_ifsc_code}
@@ -403,28 +406,30 @@ export default function OfficialForm(
 
                             />
 
-                             
 
- 
+
+
                         </div>
                     </FormCard>
+                }
+
 
             </div>
 
-              <div className="md:col-span-12 flex items-center justify-end gap-4 py-8 border-t border-outline-variant/10">
+            <div className="md:col-span-12 flex items-center justify-end gap-4 py-8 border-t border-outline-variant/10">
 
-                        <div className="flex gap-3">
-                            
-                            <Button
-                                size="xl"
-                                className="" type="submit">
-                                <Save className="h-8 w-8 mr-2" /> <span>{editMode ? 'Update' : 'Submit'} Official</span>
-                            </Button>
-                        </div>
+                <div className="flex gap-3">
+
+                    <Button
+                        size="xl"
+                        className="" type="submit">
+                        <Save className="h-8 w-8 mr-2" /> <span>{editMode ? 'Update' : 'Submit'} Official</span>
+                    </Button>
+                </div>
 
 
-                    </div>
-                    
+            </div>
+
         </form>
     )
 }
