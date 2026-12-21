@@ -3,6 +3,7 @@
 namespace App\Domains\Official\Models;
 
 use App\Domains\AccessControl\Scopes\BaseOrganizationScope;
+use App\Domains\AccessControl\Traits\HasOrganizationScope;
 use App\Domains\AccessControl\Traits\HasScope;
 use App\Domains\Compliance\Models\State;
 use App\Domains\Media\Enums\MediaCollectionEnum;
@@ -30,7 +31,7 @@ use Laravel\Scout\Searchable;
 'account_bank_name', 'account_number', 'account_ifsc_code'
 ])]
 class Official extends Model{
-     use HasFactory, HasUuids, HasMedia, Searchable, HasScope;
+     use HasFactory, HasUuids, HasMedia, Searchable, HasScope, HasOrganizationScope;
 
 protected $casts = [
     'dob' => 'date',

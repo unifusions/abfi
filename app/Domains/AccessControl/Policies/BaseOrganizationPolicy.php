@@ -23,7 +23,7 @@ abstract class BaseOrganizationPolicy
 
     protected function owns(User $user, Model $model): bool
     {
-        if ($user->hasRole('federation.admin')) {
+        if ($user->hasRole('association admin')) {
             return true;
         }
 

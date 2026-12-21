@@ -64,6 +64,6 @@ trait HandlesAuthorization
 
     protected function isFederationAdmin(User $user): bool
     {
-        return $user->hasRole('Federation Admin');
+        return $user->hasRole('association admin');
     }
 }

@@ -3,6 +3,7 @@
 namespace App\Domains\Player\Models;
 use App\Domains\AccessControl\Enums\RoleEnum;
 use App\Domains\AccessControl\Scopes\BaseOrganizationScope;
+use App\Domains\AccessControl\Traits\HasOrganizationScope;
 use App\Domains\AccessControl\Traits\HasScope;
 use App\Domains\Compliance\Models\BaseballPosition;
 
@@ -58,7 +59,7 @@ use Laravel\Scout\Searchable;
 
 class Player extends Model
 {
-    use HasFactory, HasUuids, HasMedia, Searchable, HasScope;
+    use HasFactory, HasUuids, HasMedia, Searchable, HasScope, HasOrganizationScope;
 
     protected $casts = [
         'dob' => 'date'
