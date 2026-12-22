@@ -6,6 +6,7 @@ use App\Domains\Tournament\Competition\Enums\CompetitionPhaseEnum;
 use App\Domains\Tournament\Competition\Models\TournamentCompetition;
 use App\Domains\Tournament\Models\Tournament;
 use App\Domains\Tournament\Roster\Enums\RosterStatusEnum;
+use App\Domains\Tournament\Roster\Events\RosterApproved;
 use App\Domains\Tournament\Roster\Models\Roster;
 use App\Domains\Tournament\Roster\Models\RosterPlayer;
 use App\Domains\Tournament\Roster\Resources\RosterListResource;
@@ -13,6 +14,7 @@ use App\Domains\Tournament\Roster\Resources\RosterOfficialResource;
 use App\Domains\Tournament\Roster\Resources\RosterPlayerResource;
 use App\Domains\Tournament\Roster\Services\RosterPlayerService;
 use App\Http\Controllers\Controller;
+use DB;
 
 class RosterReviewController extends Controller
 {
@@ -25,7 +27,7 @@ class RosterReviewController extends Controller
     {
         return inertia(
             'tournament/competition/rosters/roster-list',
-            ['rosters' =>RosterListResource::collection( $competition->rosters)]
+            ['rosters' => RosterListResource::collection($competition->rosters)]
         );
     }
     public function review(Roster $roster)
@@ -36,8 +38,8 @@ class RosterReviewController extends Controller
             'roster_players' => RosterPlayerResource::collection(
                 $roster->players
             ),
-            'roster_officials' =>RosterOfficialResource::collection( $roster->officials),
-            
+            'roster_officials' => RosterOfficialResource::collection($roster->officials),
+
         ]);
     }
 
@@ -53,11 +55,20 @@ class RosterReviewController extends Controller
     {
 
         $competition = $roster->competition;
- 
+
         // if($this->isAllPlayerVerified($roster))
 
-        $roster->status = RosterStatusEnum::APPROVED->value;
-        $roster->save();
+        DB::transaction(function () use ($roster) {
+
+            $roster->update([
+                'status' => RosterStatusEnum::APPROVED->value
+            ]);
+
+            event(new RosterApproved($roster));
+            // RosterApproved::dispatch($roster);
+        });
+
+
 
         if ($competition->submittedRosters()->count() === $competition->approvedRosters()->count()) {
             $competition->phase = CompetitionPhaseEnum::VERIFICATION;

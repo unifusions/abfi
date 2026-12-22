@@ -287,7 +287,7 @@
                 <table style="width:100%">
                     <tr>
                         <td colspan="1">
-                            <img src="images/logo.png" />
+                            <img src="images/logo.png" width="100px" />
                         </td>
                         <td colspan="11">
 

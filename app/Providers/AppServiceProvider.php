@@ -4,8 +4,10 @@ namespace App\Providers;
 
 use App\Domains\Notification\Events\NotificationRequested;
 use App\Domains\Notification\Listeners\SendNotification;
+use App\Domains\Tournament\Competition\Accreditation\Listeners\GenerateRosterIdCards;
+use App\Domains\Tournament\Roster\Events\RosterApproved;
 use Carbon\CarbonImmutable;
- 
+
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\ServiceProvider;
@@ -29,8 +31,9 @@ class AppServiceProvider extends ServiceProvider
         $this->configureDefaults();
 
         Event::listen(
-NotificationRequested::class,
-SendNotification::class
+            NotificationRequested::class,
+            SendNotification::class,
+RosterApproved::class,         
         );
     }
 
@@ -45,14 +48,15 @@ SendNotification::class
             app()->isProduction(),
         );
 
-        Password::defaults(fn (): ?Password => app()->isProduction()
-            ? Password::min(12)
-                ->mixedCase()
-                ->letters()
-                ->numbers()
-                ->symbols()
-                ->uncompromised()
-            : null,
+        Password::defaults(
+            fn(): ?Password => app()->isProduction()
+                ? Password::min(12)
+                    ->mixedCase()
+                    ->letters()
+                    ->numbers()
+                    ->symbols()
+                    ->uncompromised()
+                : null,
         );
     }
 }

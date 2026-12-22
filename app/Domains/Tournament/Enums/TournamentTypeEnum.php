@@ -14,9 +14,9 @@ enum TournamentTypeEnum: string
 
     public function name(){
          return match ($this) {
-            self::SUB_JUNIORS => 'Sub Juniors - U 15 National Championship ',
-            self::JUNIORS => 'Juniors - U 17 National Championship ',
-            self::SENIORS => 'Seniors National Championship ',
+            self::SUB_JUNIORS => 'Sub Juniors National Baseball Championship ',
+            self::JUNIORS => 'Juniors National Baseball Championship ',
+            self::SENIORS => 'Seniors National Baseball Championship ',
             self::ZONE => 'Inter Zonal Championship ',
             self::FEDERATION_CUP => 'Federation Cup ',
 
@@ -25,8 +25,8 @@ enum TournamentTypeEnum: string
     public function label()
     {
         return match ($this) {
-            self::SUB_JUNIORS => 'Sub Juniors - U15',
-            self::JUNIORS => 'Juniors - U17',
+            self::SUB_JUNIORS => 'Sub Juniors',
+            self::JUNIORS => 'Juniors',
             self::SENIORS => 'Seniors',
             self::ZONE => 'Zone',
             self::FEDERATION_CUP => 'Federation Cup',
@@ -42,6 +42,17 @@ enum TournamentTypeEnum: string
             self::SENIORS => 'sr',
             self::ZONE => 'zc',
             self::FEDERATION_CUP => 'fc',
+        };
+    }
+
+    public function codeLabel()
+    {
+        return match ($this) {
+            self::SUB_JUNIORS => 'U15',
+            self::JUNIORS => 'U17',
+            self::SENIORS => '',
+            self::ZONE => '',
+            self::FEDERATION_CUP => '',
         };
     }
     public function sequenceName()

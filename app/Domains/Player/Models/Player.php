@@ -59,7 +59,7 @@ use Laravel\Scout\Searchable;
 
 class Player extends Model
 {
-    use HasFactory, HasUuids, HasMedia, Searchable, HasScope, HasOrganizationScope;
+    use HasFactory, HasUuids, HasMedia, Searchable, HasScope ;
 
     protected $casts = [
         'dob' => 'date'

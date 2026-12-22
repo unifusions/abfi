@@ -19,6 +19,7 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use Illuminate\Queue\SerializesModels;
 use SpomkyLabs\Pki\X509\Certificate\Certificate;
 
 #[Fillable([
@@ -32,7 +33,7 @@ use SpomkyLabs\Pki\X509\Certificate\Certificate;
 ])]
 class Roster extends Model
 {
-    use HasUuids, SoftDeletes;
+    use HasUuids, SoftDeletes, SerializesModels;
 
     protected $casts = [
         

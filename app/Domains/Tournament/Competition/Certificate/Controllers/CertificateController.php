@@ -27,7 +27,7 @@ class CertificateController extends Controller
         $competition->update([
             'phase' => CompetitionPhaseEnum::PROCESS_CERTIFICATES
         ]);
-        return back()->with(['success' => 'All Certificates has been generated ssuccessfully. Generate PDF for final versions']);
+        return back()->with(['success' => 'All Certificates has been processed ssuccessfully. Generate PDF for final versions']);
     }
     public function generateParticipantCertificates(Tournament $tournament, TournamentCompetition $competition)
     {

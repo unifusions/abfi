@@ -1,7 +1,7 @@
 
 
 
-const EventItem = ({ month, day, type, title, location }: { month: string, day: string, type: string, title: string, location: string }) => {
+const EventItem = ({ month, day, type="", title, location }: { month: string, day: string, type: string, title: string, location: string }) => {
     return (
         <div className="flex gap-4 group cursor-pointer">
             <div
@@ -34,7 +34,7 @@ export default function EventTimeline({ events }) {
                 {
                     events.map((event) => <EventItem
                         key={event.id}
-                        month={event.month} day={event.day} type="Major" title={event?.name} location={event?.venue} />)
+                        month={event.month} day={event.day}   title={event?.name} location={event?.venue} />)
                 }
 
 

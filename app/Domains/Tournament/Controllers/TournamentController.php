@@ -77,6 +77,7 @@ class TournamentController extends Controller
                 $type->value => $type->value,
             ]);
 
+           
         $sequences = CodeSequence::whereIn('name', $sequenceNames->keys())
             ->pluck('last_number', 'name');
 
@@ -91,10 +92,12 @@ class TournamentController extends Controller
                 $lastNumber = $sequences->get($type->value, 0);
                 $exists = $existingTournaments->has($type->value);
                 $nameNumber = Number::ordinal($lastNumber) . " " . $type->name();
+                 
                 return [
                     $type->value => [
                         'type' => $type->value,
                         'label' => $type->label(),
+                        'code' => $type->codeLabel(),
                         'last_number' => $lastNumber,
                         'next_number' => $lastNumber + 1,
                         'available' => !$exists,

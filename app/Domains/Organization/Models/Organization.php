@@ -2,6 +2,7 @@
 
 namespace App\Domains\Organization\Models;
 use App\Domains\Compliance\Models\State;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
@@ -16,6 +17,10 @@ class Organization extends Model{
 
      public function state(){
         return $this->belongsTo(State::class, 'state_id');
+    }
+
+    public function users(){
+        return $this->hasMany(User::class);
     }
     
 }

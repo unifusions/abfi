@@ -8,12 +8,40 @@ use App\Domains\Tournament\Competition\Accreditation\Models\TournamentAccreditat
 use App\Domains\Tournament\Competition\Enums\CompetitionPhaseEnum;
 
 use App\Domains\Tournament\Competition\Models\TournamentCompetition;
+use App\Domains\Tournament\Roster\Models\Roster;
 use DB;
 use Str;
 
 class AccreditationService
 {
 
+    public function issueForRoster(Roster $roster)
+    {
+        $accreditations = collect();
+        $competition = $roster->competition;
+
+        foreach ($roster->players as $rosterPlayer) {
+            $accreditations->push(
+                $this->issuePlayer(
+                    $competition,
+                    $roster,
+                    $rosterPlayer
+                )
+            );
+        }
+
+         foreach ($roster->officials as $official) {
+                        $accreditations->push(
+                            $this->issueOfficial(
+                                $competition,
+                                $roster,
+                                $official
+                            )
+                        );
+                    }
+
+       return $accreditations;
+    }
     public function issueForCompetition(TournamentCompetition $competition)
     {
         return DB::transaction(function () use ($competition) {
@@ -60,7 +88,7 @@ class AccreditationService
         $rosterPlayer
     ): TournamentAccreditation {
 
-      
+
         $accreditation = TournamentAccreditation::create([
             'holder_type' => 'player',
 
@@ -72,7 +100,7 @@ class AccreditationService
             'player_id' => $rosterPlayer->player_id,
 
             'card_number' => $this->generateCardNumber(),
-            'qr_token' =>  Str::uuid(),
+            'qr_token' => Str::uuid(),
 
             'snapshot' => $this->buildPlayerSnapshot(
                 $competition,
@@ -97,7 +125,7 @@ class AccreditationService
         $roster,
         $rosterOfficial
     ): TournamentAccreditation {
-       
+
         $accreditation = TournamentAccreditation::create([
             'holder_type' => 'official',
 
