@@ -184,7 +184,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
                     <!-- Member 1 -->
                     <div class="group  ">
-                        <div
+                        <div'
                             class="aspect-[9/10] max-h-64  overflow-hidden rounded-xl mb-6 bg-surface-container-high relative mx-auto">
                             <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 "
                                 data-alt="Professional studio portrait of Mr. M N Krishnamurthy, President of ABFI, a middle-aged man with a authoritative and kind expression, wearing a professional dark suit against a clean studio background. Corporate photography style, high-end lighting with soft shadows, representing institutional trust and leadership for the Amateur Baseball Federation of India."
@@ -199,7 +199,7 @@
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
                                 President ABFI | Bhubaneswar</p>
 <p class="font-label-md text-label-md    mt-1">
-                                president@baseballindia.com
+                                president1@baseballindia.com
                             </p>
                               
                         </div>
