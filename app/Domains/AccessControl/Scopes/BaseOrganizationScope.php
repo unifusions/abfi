@@ -14,18 +14,17 @@ class BaseOrganizationScope implements Scope
     public function apply(Builder $builder, Model $model): void
     {
         $user = auth()->user();
- 
+
         if (!$user || $user->is_super_admin || $user->hasRole('admin')) {
-        
+
             return;
 
         }
-       
-        if ($user->hasPermission($user->permissions()->get()))
-   
-            $builder->where(
+
+          $builder->where(
                 $model->getTable() . '.organization_id',
                 $user->organization_id
             );
+         
     }
 }

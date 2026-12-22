@@ -67,13 +67,14 @@ trait HasRoles
         }
  
         $permissions = (array) $permissions;
-
-        return Permission::query()
+ 
+        return  Permission::query()
             ->whereIn('code', $permissions)
             ->whereHas('roles.users', function ($query) {
                 $query->whereKey($this->id);
             })
             ->exists();
+            
     }
 
 
