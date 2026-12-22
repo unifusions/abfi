@@ -22,7 +22,7 @@ class BaseOrganizationScope implements Scope
         }
        
         if ($user->hasPermission($user->permissions()->get()))
-    dd("admin");
+   
             $builder->where(
                 $model->getTable() . '.organization_id',
                 $user->organization_id

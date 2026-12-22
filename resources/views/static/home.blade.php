@@ -72,8 +72,8 @@
                                 <li><a class="flex items-center justify-between py-2 border-b border-on-primary/20 hover:text-primary-fixed transition-colors"
                                         href="#"><span>Join a Team</span> <span
                                             class="material-symbols-outlined text-sm">group_add</span></a>
-                                        </li>
-                             
+                                </li>
+
                             </ul>
                         </div>
                         <div class="bg-tertiary text-on-tertiary p-8 rounded-xl flex items-center gap-4">
@@ -183,9 +183,10 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
                     <!-- Member 1 -->
-                    <div class="group">
-                        <div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 bg-surface-container-high relative">
-                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    <div class="group  ">
+                        <div
+                            class="aspect-[9/10] max-h-64  overflow-hidden rounded-xl mb-6 bg-surface-container-high relative mx-auto">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 "
                                 data-alt="Professional studio portrait of Mr. M N Krishnamurthy, President of ABFI, a middle-aged man with a authoritative and kind expression, wearing a professional dark suit against a clean studio background. Corporate photography style, high-end lighting with soft shadows, representing institutional trust and leadership for the Amateur Baseball Federation of India."
                                 src={{ asset('images/leadership/pankaj-l-mohanty.jpeg') }} />
                             <div
@@ -196,12 +197,17 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr. Pankaj L Mohanty</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                President ABFI</p>
+                                President ABFI | Bhubaneswar</p>
+<p class="font-label-md text-label-md    mt-1">
+                                president@baseballindia.com
+                            </p>
+                              
                         </div>
                     </div>
                     <!-- Member 2 -->
                     <div class="group">
-                        <div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 bg-surface-container-high relative">
+                        <div
+                            class="aspect-[9/10] max-h-64 overflow-hidden rounded-xl mb-6 bg-surface-container-high relative mx-auto">
                             <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                                 data-alt="Professional portrait of Mr. Harish Kumar, Secretary General of ABFI. A man in formal business attire with a focused and professional demeanor. The photo is taken in a modern office environment with professional lighting, clear focus on features, and a high-contrast corporate look mirroring the national sports federation's authority."
                                 src={{ asset('images/leadership/aravind-kumar.jpeg') }} />
@@ -213,12 +219,15 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr.Arvind Kumar</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                Secretary General ABFI </p>
+                                Secretary General ABFI | Rohtak</p>
+                            <p class="font-label-md text-label-md     mt-1">
+                                secretarygeneralabfi@gmail.com </p>
                         </div>
                     </div>
                     <!-- Member 3 -->
                     <div class="group">
-                        <div class="aspect-[4/5] overflow-hidden rounded-xl mb-6 bg-surface-container-high relative">
+                        <div
+                            class=" aspect-[9/10] max-h-64  overflow-hidden rounded-xl mb-6 bg-surface-container-high relative mx-auto">
                             <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                                 data-alt="" src={{ asset('images/leadership/venkat.jpg') }} />
                             <div
@@ -229,7 +238,10 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr.S.Venkat</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                Treasurer ABFI</p>
+                                Treasurer ABFI | Chennai</p>
+                            <p class="font-label-md text-label-md    mt-1">
+                                treasurer@baseballindia.com
+                            </p>
                         </div>
                     </div>
                 </div>
