@@ -13,7 +13,7 @@ class AboutController extends Controller{
     public function affiliate(){
         return view('static.about.affiliate', 
         [
-            'associations' => Organization::all(),
+            'associations' => Organization::orderBy('name', 'asc')->get(),
         ]
     );
     }

@@ -19,7 +19,7 @@ class ContactController extends Controller{
 
     // 'president@baseballindia.com',
         app(NotificationService::class)->send(
-            recipients: [ 'president@baseballindia.com'],
+            recipients: [ 'treasurer@baseballindia.com'],
             notification: new ContactNotification(
                 fullName:$request->full_name,
                 subject:$request->subject,
