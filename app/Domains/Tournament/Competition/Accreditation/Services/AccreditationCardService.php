@@ -49,7 +49,7 @@ class AccreditationCardService
         $accreditations = TournamentAccreditation::query()
             ->where('roster_id', $roster->id)
             ->where('is_active', true)
-            ->orderBy('id')
+            ->orderBy('id')->with('rosterOfficial')
             ->get();
 
         abort_if($accreditations->isEmpty(), 404);

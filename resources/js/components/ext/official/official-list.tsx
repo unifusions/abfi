@@ -4,7 +4,8 @@ import TableContainer from "../table-container"
 import { TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Link } from "@inertiajs/react"
 import TableRowAction from "../table-row-actions"
-import { edit } from "@/routes/officials"
+import { edit, show } from "@/routes/officials"
+import { useAuthorization } from "@/hooks/use-authorization"
 
 const officials = [
     {
@@ -79,6 +80,7 @@ const officials = [
 ]
 
 export default function OfficialList({ officials }) {
+    const { can } = useAuthorization();
     return (
         <TableContainer>
             <TableRow>
@@ -133,11 +135,12 @@ export default function OfficialList({ officials }) {
 
 
                                 <TableCell className="  text-right">
-                                    <TableRowAction 
-                                        editUrl={edit({official:official?.id}).url}
-                                    
+                                    <TableRowAction
+                                  viewUrl={show({ official: official?.id }).url}
+                                        editUrl={edit({ official: official?.id }).url}
+                                        canEdit={can('official.update')}
                                     />
-                                    
+
                                 </TableCell>
                             </TableRow>
 

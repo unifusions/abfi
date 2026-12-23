@@ -2,6 +2,7 @@ import AppPagination from "@/components/ext/app-pagination";
 import TableContainer from "@/components/ext/table-container";
 import TableRowAction from "@/components/ext/table-row-actions";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { useAuthorization } from "@/hooks/use-authorization";
 import { cn } from "@/lib/utils";
 
 import { show, edit } from "@/routes/players";
@@ -11,6 +12,7 @@ import { Eye, Pencil } from "lucide-react";
 export default function PlayerList({ players, disabled }) {
 
     const { data, ...paginationData } = players;
+     const { can, permissions } = useAuthorization();
     return (
         <>
             <TableContainer>
@@ -60,7 +62,7 @@ export default function PlayerList({ players, disabled }) {
                             viewUrl={show({ player: player?.id }).url}
                             editUrl={edit({ player: player?.id }).url}
                             canDelete={false}
-                            
+                            canEdit= {can('player.update')}
                             />
                         
 

@@ -343,6 +343,9 @@
                         ?? $role;
 
 
+                    if ($holderType === 'official') {
+                        $position = ucfirst($accreditation?->rosterOfficial?->type);
+                    }
 
                     $issuedDate = $accreditation->issued_at
                         ? $accreditation->issued_at->format('m / Y')

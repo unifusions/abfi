@@ -3,13 +3,15 @@
 
 <head>
     <meta charset="UTF-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
     <style>
         @page {
             size: A4 portrait;
             margin: 10mm;
-             margin:auto;
+            margin: auto;
         }
 
         * {
@@ -29,11 +31,11 @@
             page-break-after: always;
             position: relative;
 
-            text-align:center ;
+            text-align: center;
             font-size: 0;
             margin: 0 auto;
-            padding-top: 10mm; 
-    box-sizing: border-box;
+            padding-top: 10mm;
+            box-sizing: border-box;
         }
 
         .page:last-child {
@@ -65,7 +67,7 @@
             background: #ffffff;
 
             border: 0.2mm dashed #aeb4bd;
-           
+
         }
 
         .card:nth-child(2n) {
@@ -104,14 +106,14 @@
             border-radius: 2mm;
             background: #ffffff;
             text-align: center;
-           
-         
-           
+
+
+
             color: #10294d;
         }
 
         .logo img {
-             
+
             /* left: 5mm;
             top: 3.5mm; */
             width: 10mm;
@@ -128,7 +130,7 @@
             letter-spacing: .15px;
             color: #ffffff;
             text-transform: uppercase;
-            text-align:left;
+            text-align: left;
             font-family: 'Public Sans'
         }
 
@@ -140,7 +142,7 @@
             letter-spacing: .7px;
             color: #b8c9e4;
             text-transform: uppercase;
-             text-align:left;
+            text-align: left;
         }
 
         .season {
@@ -193,7 +195,7 @@
             left: 29mm;
             top: 24mm;
             width: 38mm;
-             text-align:left;
+            text-align: left;
         }
 
         .label {
@@ -282,7 +284,7 @@
             width: 11mm;
             height: 11mm;
             padding: 1.2mm;
-           
+
             background: #ffffff;
         }
 
@@ -336,7 +338,7 @@
         <div class="page">
 
             @foreach ($page as $accreditation)
- 
+
                 @php
                     $snapshot = $accreditation->snapshot;
 
@@ -350,8 +352,9 @@
 
                     $photo = $holder['photo_path'] ?? null;
 
- 
- $localPath = public_path(parse_url($accreditation->photo_url, PHP_URL_PATH));
+                   
+
+                    $localPath = public_path(parse_url($accreditation->photo_url, PHP_URL_PATH));
                     $association =
                         $snapshot['association']['name'] ?? '';
 
@@ -366,7 +369,9 @@
                         ?? $snapshot['position']
                         ?? $role;
 
-                  
+                    if ($holderType === 'official') {
+                        $position = ucfirst($accreditation?->rosterOfficial?->type);
+                    }
 
                     $issuedDate = $accreditation->generated_at
                         ? $accreditation->generated_at->format('m / Y')
@@ -380,14 +385,14 @@
                         ? storage_path('app/public/' . $accreditation->qr_path)
                         : null;
 
-                        $qrPng = app(App\Domains\QrCode\Services\QrcodeService::class)->png($accreditation->qrCode);
-                        $qrBase64 = base64_encode($qrPng);
+                    $qrPng = app(App\Domains\QrCode\Services\QrcodeService::class)->png($accreditation->qrCode);
+                    $qrBase64 = base64_encode($qrPng);
                 @endphp
 
 
                 <div class="card">
 
-                
+
 
                     <div class="header">
 
@@ -404,7 +409,7 @@
                             FEDERATION OFFICIAL CREDENTIAL
                         </div>
 
-                       
+
                         <div class="header-red-line"></div>
 
                     </div>
@@ -413,9 +418,9 @@
                     {{-- PHOTO --}}
 
                     <div class="photo-frame">
- 
+
                         @if ($photo)
-                            <img class="photo" src="{{ public_path(parse_url($photo, PHP_URL_PATH)) }}"> 
+                            <img class="photo" src="{{ public_path(parse_url($photo, PHP_URL_PATH)) }}">
                         @endif
 
                     </div>
@@ -457,6 +462,8 @@
 
                                 <div class="value position-value">
                                     {{ $position }}
+
+
                                 </div>
 
                             </div>
@@ -482,11 +489,11 @@
                             <div class="bottom-field issue">
 
                                 <div class="label">
-                                    ISSUANCE 
+                                    ISSUANCE
                                 </div>
 
                                 <div class="bottom-value">
-                               {{ $issuedDate }}
+                                    {{ $issuedDate }}
                                 </div>
 
                             </div>
@@ -498,20 +505,15 @@
 
                     {{-- QR CODE --}}
 
-                  
 
-                        <div class="qr-wrapper">
- 
-                        <img
-    src="data:image/png;base64,{{ $qrBase64 }}"
-   
-    alt="QR Code"
-    class="qr"
-/>
 
-                        </div>
+                    <div class="qr-wrapper">
 
-                
+                        <img src="data:image/png;base64,{{ $qrBase64 }}" alt="QR Code" class="qr" />
+
+                    </div>
+
+
 
                     {{-- SIGNATURE --}}
 

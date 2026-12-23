@@ -8,6 +8,7 @@ class UpdatePlayer
 {
     public function handle(Player $player, array $data): Player
     {
+       
         $data['updated_by'] = auth()->user()->id;
         $player->update($data);
         if ($data['player_positions'])
