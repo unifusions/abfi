@@ -197,7 +197,7 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr. Pankaj L Mohanty</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                President ABFI | Bhubaneswar</p>
+                                President ABFI <br/>(Bhubaneswar)</p>
 <p class="font-label-md text-label-md    mt-1">
                                 president@baseballindia.com
                             </p>
@@ -219,7 +219,7 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr.Arvind Kumar</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                Secretary General ABFI | Rohtak</p>
+                                Secretary General ABFI <br/>(Rohtak)</p>
                             <p class="font-label-md text-label-md     mt-1">
                                 secretarygeneralabfi1@gmail.com </p>
                         </div>
@@ -238,7 +238,7 @@
                             <h4 class="font-headline-md text-headline-md text-primary">Mr.S.Venkat</h4>
                             <p
                                 class="font-label-lg text-label-lg text-secondary uppercase font-bold tracking-widest mt-1">
-                                Treasurer ABFI | Chennai</p>
+                                Treasurer ABFI <br/>(Chennai)</p>
                             <p class="font-label-md text-label-md    mt-1">
                                 treasurer@baseballindia.com
                             </p>
