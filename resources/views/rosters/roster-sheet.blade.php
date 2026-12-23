@@ -370,7 +370,7 @@
                     <div class="photo-frame">
 
                         @if ($photoPath && file_exists($photoPath))
-                            <img class="photo" src="{{ $photoPath }}">
+                            <img class="photo" src="{{ public_path(parse_url($photo, PHP_URL_PATH)) }}>
                         @endif
 
                     </div>
