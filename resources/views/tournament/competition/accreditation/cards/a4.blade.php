@@ -351,6 +351,7 @@
                     $photo = $holder['photo_path'] ?? null;
 
  
+ $localPath = public_path(parse_url($accreditation->photo_url, PHP_URL_PATH));
                     $association =
                         $snapshot['association']['name'] ?? '';
 
@@ -414,7 +415,7 @@
                     <div class="photo-frame">
  
                         @if ($photo)
-                            <img class="photo" src="{{ $photo }}"> 
+                            <img class="photo" src="{{ public_path(parse_url($photo, PHP_URL_PATH)) }}"> 
                         @endif
 
                     </div>
