@@ -14,35 +14,36 @@ export default function RosterIndex({
 }) {
 
     useSetBreadcrumbs([
-        {title : 'Dashboard', href: dashboard().url},
-        {title : 'Rosters' , href : index().url}
+        { title: 'Dashboard', href: dashboard().url },
+        { title: 'Rosters', href: index().url }
     ])
     const { can, permissions } = useAuthorization();
-const { totalRosters, submittedRosters, approvedRosters } = stats;
+    const { totalRosters, submittedRosters, approvedRosters, draftRosters } = stats;
     const cardStats = [
         {
             label: 'Total Rosters',
             value: totalRosters?.count,
-            changeType : totalRosters?.changeType,
-            changeValue :totalRosters?.changeValue,
+            changeType: totalRosters?.changeType,
+            changeValue: totalRosters?.changeValue,
         },
+        
         {
-            label: 'Drafts',
+            label: 'Submitted',
             value: submittedRosters?.count,
-            // changeType : submittedRosters?.changeType,
-            // changeValue : submittedRosters?.changeValue,
+            changeType: submittedRosters?.changeType,
+            changeValue: submittedRosters?.changeValue,
         },
         {
             label: 'Approved Rosters',
             value: approvedRosters?.count,
-            changeType : approvedRosters?.changeType,
-            changeValue : approvedRosters?.changeValue
+            changeType: approvedRosters?.changeType,
+            changeValue: approvedRosters?.changeValue
         }
     ]
     return (
         <>
             <PageHeader title="Roster Directory">
-
+ 
                 {can('roster.create') && <LinkButton href={create()} icon={Plus}> New Roster </LinkButton>}
             </PageHeader>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">

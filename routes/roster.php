@@ -18,19 +18,20 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
     Route::prefix('rosters/{roster}')->name('rosters.')
         ->group(function () {
-          
+
             Route::controller(RosterReviewController::class)->name('review.')->group(
                 function () {
                     Route::get('/review', 'review')->name('index');
                     Route::post('/approve', 'approve')->name('approve');
+                    Route::post('/disapprove', 'disapprove')->name('disapprove');
                     Route::post('/approve-player/{rosterPlayer}', 'approvePlayer')->name('approvePlayer');
                 }
             );
 
             Route::controller(RosterMemberReplaceController::class)->name('replace.')->group(
-                function(){
+                function () {
                     Route::get('/manage-roster-members', 'index')->name('index');
-                    Route::post('/replace-roster-member','replaceMember')->name('replace');
+                    Route::post('/replace-roster-member', 'replaceMember')->name('replace');
                 }
             );
 
@@ -59,13 +60,13 @@ Route::middleware(['auth', 'verified'])->group(function () {
             );
 
             Route::controller(RosterCertificateController::class)->prefix('certificates')->name('certificates.')->group(
-                function(){
+                function () {
                     Route::get('{certficate}/download', 'downloadSingle')->name('downloadSingle');
                     Route::get('/download-all', 'downloadForRoster')->name('downloadForRoster');
                 }
             );
 
-              Route::get('/print',[ RosterController::class, 'print'])->name('rosters.printRosters');
+            Route::get('/print', [RosterController::class, 'print'])->name('rosters.printRosters');
 
             Route::get('/builder', [RosterBuilderController::class, 'show'])
                 ->name('rosters.builder');

@@ -80,6 +80,17 @@ class RosterReviewController extends Controller
         ]);
     }
 
+    public function disapprove(Roster $roster)
+    {
+        $roster->update([
+            'status' => RosterStatusEnum::DRAFT->value
+        ]);
+
+        return redirect()->route('rosters.index')->with([
+            'success' => "Roster {$roster->name} has been rejected"
+        ]);
+    }
+
     protected function isAllPlayerVerified($roster)
     {
         $unverifiedPlayers = $roster->players

@@ -43,17 +43,17 @@ export default function RosterReview({ roster, roster_players, roster_officials 
                                 <span class="text-[11px] bg-primary text-on-primary px-1.5 py-0.5 rounded font-bold">{roster_players?.data?.length} + {roster_officials?.length}</span>
                             </div>
                         </div> */}
-                        <Button  
+                        {/* <Button
                             size="xl"
-                           variant="outline"
-                                                   >
+                            variant="outline"
+                        >
                             <Printer />
                             Print Official Verification Dossier
-                        </Button>
+                        </Button> */}
                     </div>
                 </div>
 
-               
+
             </section>
 
 
@@ -78,28 +78,31 @@ export default function RosterReview({ roster, roster_players, roster_officials 
                 </div>
             </section>
 
-            <section class="space-y-3 pt-2 pb-4">
-                <div class="flex items-center justify-between">
-                    <div class="flex items-center gap-2">
-                        <h2 class="font-headline text-lg font-black uppercase tracking-tight text-primary">Roster Officials
-                          </h2>
-                        
+            <section className="space-y-3 pt-2 pb-4">
+                <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2">
+                        <h2 className="font-headline text-lg font-black uppercase tracking-tight text-primary">Roster Officials
+                        </h2>
+
                     </div>
-                    
+
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
-                    <OfficialReviewCard />
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
+                    {roster_officials?.data?.map((official) => 
+                    <OfficialReviewCard key={official?.id} official={official} />
+                    )}
+                    
                 </div>
             </section>
 
-{roster?.status !== 'approved' && 
-    <RosterSignoff
-    roster={roster?.id}
-    officialCount={roster_officials?.data?.length}
-    atheletsCount={roster_players?.data?.length}
-/>
-}
-        
+            {roster?.status !== 'approved' &&
+                <RosterSignoff
+                    roster={roster?.id}
+                    officialCount={roster_officials?.data?.length}
+                    atheletsCount={roster_players?.data?.length}
+                />
+            }
+
 
         </>
     )

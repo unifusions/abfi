@@ -103,7 +103,7 @@ export default function RosterShow({ roster, players, tournament, canReplaceMemb
                             {officials?.data?.map((official) => 
                             
                               <div key={official?.id} className="flex items-center gap-3">
-                                <img src="https://placehold.co/60x60.jpg" />
+                                <img src={official?.profile_photo} className="w-16 h-16"/>
                                 <div>
                                    
                                     <p className="font-headline font-bold text-sm text-on-surface leading-tight">{official?.name}</p>

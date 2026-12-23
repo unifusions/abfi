@@ -10,16 +10,28 @@ use Illuminate\Database\Eloquent\Builder;
 class IndexRosterAction
 {
 
-    protected function getYearOverStats(Builder $query, ?callable $filter = null)
+    protected function getYearOverStats(Builder $query)
     {
+       
         $currentYearQuery = clone $query;
         $lastYearQuery = clone $query;
-        if ($filter) {
-            $filter($currentYearQuery);
-            $filter($lastYearQuery);
-        }
+        // if ($filter) {
+        //   $filter($currentYearQuery);
+        //     $filter($lastYearQuery);
+
+          
+        // }
+ 
+      
+        
         $currentYearCount = $currentYearQuery->whereYear('submitted_at', Carbon::now()->year)->count();
         $lastYearCount = $lastYearQuery->whereYear('submitted_at', Carbon::now()->subYear()->year)->count();
+        
+        // $currentYearCount = (clone $query)
+        // ->whereYear('submitted_at', now()->year)
+        // ->count();
+
+        
         if ($lastYearCount > 0) {
             $percentageChange = (($currentYearCount - $lastYearCount) / $lastYearCount) * 100;
         } else {
@@ -38,10 +50,12 @@ class IndexRosterAction
         ];
     }
     public function handle() {
-        return [
+
+         return [
             'totalRosters' => $this->getYearOverStats(Roster::query()),
-            'submittedRosters' => $this->getYearOverStats(Roster::query(), function ($query) { $query->where('status', '!=' , RosterStatusEnum::DRAFT);} ), 
-            'approvedRosters' => $this->getYearOverStats(Roster::query(), function ($query) { $query->where('status', '!=' , RosterStatusEnum::APPROVED);} ) 
+            'draftRosters' => $this->getYearOverStats(Roster::query()->where('status', '=' , RosterStatusEnum::DRAFT->value)),
+            'submittedRosters' => $this->getYearOverStats(Roster::query()->where('status', '!=' , RosterStatusEnum::DRAFT->value)), 
+            'approvedRosters' => $this->getYearOverStats(Roster::query()->where('status', '=' , RosterStatusEnum::APPROVED->value)) 
         ];
     }
 }

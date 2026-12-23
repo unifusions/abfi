@@ -1,6 +1,6 @@
 import AuditId from "@/components/ext/audit-log-id";
 import ProcessingButton from "@/components/ext/processing-button";
-import { approve } from "@/routes/rosters/review";
+import { approve, disapprove } from "@/routes/rosters/review";
 import { useForm } from "@inertiajs/react";
 import { CheckCircle, Shield, XCircle } from "lucide-react";
 
@@ -111,6 +111,7 @@ export default function RosterSignoff({ roster, atheletsCount, officialCount }) 
                size="xl"
                className=" px-5 py-3 flex-1  "
                variant="outline"
+                 processing={processing} onClick={() => post(disapprove({ roster: roster }).url)}
                 >
                     <XCircle />
                     Disapprove Roster

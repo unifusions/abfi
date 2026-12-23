@@ -15,8 +15,8 @@ class RosterDetailOfficialResource extends JsonResource
             'id' => $this->id,
 
             'name' => implode(' ', [$this->official->first_name, $this->official->middle_name]),
-            'role' => $this->type 
-            // 'profile_photo' => $this->player->getMediaUrl(MediaCollectionEnum::PROFILE),
+            'role' => $this->type, 
+            'profile_photo' => $this->official->getMediaUrl(MediaCollectionEnum::PROFILE),
             // 'positions' => $this->player->positions->pluck('name'),
             // 'age' => Carbon::parse($this->player->dob)->age,
             // 'code' => $this->player->player_code,
