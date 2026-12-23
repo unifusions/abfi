@@ -336,7 +336,7 @@
         <div class="page">
 
             @foreach ($page as $accreditation)
-
+ 
                 @php
                     $snapshot = $accreditation->snapshot;
 
@@ -350,6 +350,7 @@
 
                     $photo = $holder['photo_path'] ?? null;
 
+ 
                     $association =
                         $snapshot['association']['name'] ?? '';
 
@@ -411,9 +412,9 @@
                     {{-- PHOTO --}}
 
                     <div class="photo-frame">
-
-                        @if ($photoPath && file_exists($photoPath))
-                            <img class="photo" src="{{ $photoPath }}">
+ 
+                        @if ($photo)
+                            <img class="photo" src="{{ $photo }}"> 
                         @endif
 
                     </div>
