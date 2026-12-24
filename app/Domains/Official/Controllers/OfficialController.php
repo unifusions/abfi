@@ -7,6 +7,7 @@ use App\Domains\Media\Enums\MediaCollectionEnum;
 use App\Domains\Official\Models\Official;
 use App\Domains\Official\Requests\StoreOfficialRequest;
 use App\Domains\Official\Requests\UpdateOfficialRequest;
+use App\Domains\Official\Resources\OfficialDetailResource;
 use App\Domains\Official\Resources\OfficialListResource;
 use App\Domains\Official\Services\OfficialService;
 use App\Domains\Organization\Models\Organization;
@@ -81,7 +82,7 @@ class OfficialController extends Controller
      */
     public function show(Official $official)
     {
-     return inertia('official/official-view');
+     return inertia('official/official-view', ['official' => OfficialDetailResource::make($official)]);
     }
 
     /**
