@@ -22,21 +22,21 @@
       "_wayfinder-Dp7PqxvV.js"
     ]
   },
-  "_add-roster-official-dialog-CtBLMJeX.js": {
-    "file": "assets/add-roster-official-dialog-CtBLMJeX.js",
+  "_add-roster-official-dialog-E97xBUes.js": {
+    "file": "assets/add-roster-official-dialog-E97xBUes.js",
     "name": "add-roster-official-dialog",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
       "_rosterofficials--ssG7vlT.js",
-      "_dialog-CRfF30la.js",
-      "_form-select-C2vwRfBK.js",
-      "_processing-button-BktqWeNG.js"
+      "_dialog-DabZ2fYF.js",
+      "_form-select-DDexDM08.js",
+      "_processing-button-C4QztmaG.js"
     ]
   },
-  "_add-to-pool-dialog-B4ozocCQ.js": {
-    "file": "assets/add-to-pool-dialog-B4ozocCQ.js",
+  "_add-to-pool-dialog-Bzw-JVWs.js": {
+    "file": "assets/add-to-pool-dialog-Bzw-JVWs.js",
     "name": "add-to-pool-dialog",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -50,12 +50,12 @@
       "_dist--KPULGJs.js",
       "_pools-CkjYXyQ-.js",
       "resources/js/app.tsx",
-      "_dialog-CRfF30la.js",
+      "_dialog-DabZ2fYF.js",
       "_stateColors-xK_OaDAi.js"
     ]
   },
-  "_app-pagination-C5rl4pN6.js": {
-    "file": "assets/app-pagination-C5rl4pN6.js",
+  "_app-pagination-BXjFCtvV.js": {
+    "file": "assets/app-pagination-BXjFCtvV.js",
     "name": "app-pagination",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -150,8 +150,8 @@
       "_compiler-runtime-BGETZSnf.js"
     ]
   },
-  "_createable-select-CWDTUq43.js": {
-    "file": "assets/createable-select-CWDTUq43.js",
+  "_createable-select-kqogSf7o.js": {
+    "file": "assets/createable-select-kqogSf7o.js",
     "name": "createable-select",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -161,11 +161,11 @@
       "_createLucideIcon-Pz103q52.js",
       "_loader-circle-D1dZhoL9.js",
       "resources/js/app.tsx",
-      "_form-input-with-icon-C-MVblGZ.js"
+      "_form-input-with-icon-S6qsx2PK.js"
     ]
   },
-  "_dialog-CRfF30la.js": {
-    "file": "assets/dialog-CRfF30la.js",
+  "_dialog-DabZ2fYF.js": {
+    "file": "assets/dialog-DabZ2fYF.js",
     "name": "dialog",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -174,8 +174,8 @@
       "resources/js/app.tsx"
     ]
   },
-  "_dialog-form-button-B8DMUxeP.js": {
-    "file": "assets/dialog-form-button-B8DMUxeP.js",
+  "_dialog-form-button-D0rcq9ay.js": {
+    "file": "assets/dialog-form-button-D0rcq9ay.js",
     "name": "dialog-form-button",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -244,8 +244,8 @@
       "_createLucideIcon-Pz103q52.js"
     ]
   },
-  "_field-C7JXjJdF.js": {
-    "file": "assets/field-C7JXjJdF.js",
+  "_field-CnvTMwk2.js": {
+    "file": "assets/field-CnvTMwk2.js",
     "name": "field",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -278,8 +278,8 @@
       "_createLucideIcon-Pz103q52.js"
     ]
   },
-  "_fixture-lock-CSjV8yoz.js": {
-    "file": "assets/fixture-lock-CSjV8yoz.js",
+  "_fixture-lock-e-pivt2b.js": {
+    "file": "assets/fixture-lock-e-pivt2b.js",
     "name": "fixture-lock",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -315,8 +315,8 @@
       "_utils-BNhDZxi-.js"
     ]
   },
-  "_form-checkbox-BaooTS5K.js": {
-    "file": "assets/form-checkbox-BaooTS5K.js",
+  "_form-checkbox-Bp1WXP5D.js": {
+    "file": "assets/form-checkbox-Bp1WXP5D.js",
     "name": "form-checkbox",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -325,11 +325,11 @@
       "_dist-Skvx1csQ.js",
       "_utils-BNhDZxi-.js",
       "_check-BdmZf7Zp.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "resources/js/app.tsx",
       "_input-error-Cxp6NWUI.js",
       "_form-label-BUo_wXKa.js",
-      "_field-C7JXjJdF.js"
+      "_field-CnvTMwk2.js"
     ]
   },
   "_form-input-DwDHF-cZ.js": {
@@ -343,8 +343,8 @@
       "_form-label-BUo_wXKa.js"
     ]
   },
-  "_form-input-with-icon-C-MVblGZ.js": {
-    "file": "assets/form-input-with-icon-C-MVblGZ.js",
+  "_form-input-with-icon-S6qsx2PK.js": {
+    "file": "assets/form-input-with-icon-S6qsx2PK.js",
     "name": "form-input-with-icon",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -362,8 +362,8 @@
       "_compiler-runtime-BGETZSnf.js"
     ]
   },
-  "_form-radio-BUX4zLUt.js": {
-    "file": "assets/form-radio-BUX4zLUt.js",
+  "_form-radio-naTuPYDu.js": {
+    "file": "assets/form-radio-naTuPYDu.js",
     "name": "form-radio",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -373,26 +373,26 @@
       "_floating-ui.utils.dom-ClOySxB3.js",
       "_utils-BNhDZxi-.js",
       "_check-BdmZf7Zp.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "resources/js/app.tsx",
       "_input-error-Cxp6NWUI.js",
       "_form-label-BUo_wXKa.js",
-      "_field-C7JXjJdF.js",
-      "_radio-group-D7DAPLU0.js",
-      "_input-group-dUdXmgjU.js"
+      "_field-CnvTMwk2.js",
+      "_radio-group-DGLYcTMW.js",
+      "_input-group-CRBggIdw.js"
     ]
   },
-  "_form-select-C2vwRfBK.js": {
-    "file": "assets/form-select-C2vwRfBK.js",
+  "_form-select-DDexDM08.js": {
+    "file": "assets/form-select-DDexDM08.js",
     "name": "form-select",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "_input-error-Cxp6NWUI.js",
       "_form-label-BUo_wXKa.js",
-      "_field-C7JXjJdF.js"
+      "_field-CnvTMwk2.js"
     ]
   },
   "_info-BhFaG43b.js": {
@@ -411,8 +411,8 @@
       "_utils-BNhDZxi-.js"
     ]
   },
-  "_input-group-dUdXmgjU.js": {
-    "file": "assets/input-group-dUdXmgjU.js",
+  "_input-group-CRBggIdw.js": {
+    "file": "assets/input-group-CRBggIdw.js",
     "name": "input-group",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -509,8 +509,8 @@
       "_stateColors-xK_OaDAi.js"
     ]
   },
-  "_match-result-update-dialog-form-CqJp2E3M.js": {
-    "file": "assets/match-result-update-dialog-form-CqJp2E3M.js",
+  "_match-result-update-dialog-form-B4uy_eJG.js": {
+    "file": "assets/match-result-update-dialog-form-B4uy_eJG.js",
     "name": "match-result-update-dialog-form",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -524,7 +524,7 @@
       "resources/js/app.tsx",
       "_label-WFv_5LWQ.js",
       "_form-input-DwDHF-cZ.js",
-      "_dialog-CRfF30la.js",
+      "_dialog-DabZ2fYF.js",
       "_textarea-wBjdy12Y.js",
       "_stateColors-xK_OaDAi.js"
     ]
@@ -567,8 +567,8 @@
       "_confirm-Culw9Q-x.js"
     ]
   },
-  "_password-input-BXw2m7BV.js": {
-    "file": "assets/password-input-BXw2m7BV.js",
+  "_password-input-BZ_RDWLz.js": {
+    "file": "assets/password-input-BZ_RDWLz.js",
     "name": "password-input",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -598,8 +598,8 @@
       "_mail-uFw71rEo.js"
     ]
   },
-  "_player-approve-9bcQcqox.js": {
-    "file": "assets/player-approve-9bcQcqox.js",
+  "_player-approve-BWb59cg-.js": {
+    "file": "assets/player-approve-BWb59cg-.js",
     "name": "player-approve",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -633,8 +633,8 @@
       "_createLucideIcon-Pz103q52.js"
     ]
   },
-  "_pool-lock-BzPFIetH.js": {
-    "file": "assets/pool-lock-BzPFIetH.js",
+  "_pool-lock-Dw-7Ieen.js": {
+    "file": "assets/pool-lock-Dw-7Ieen.js",
     "name": "pool-lock",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -652,12 +652,12 @@
       "_wayfinder-Dp7PqxvV.js"
     ]
   },
-  "_preload-helper-B6JZccWF.js": {
-    "file": "assets/preload-helper-B6JZccWF.js",
+  "_preload-helper-BdlTWWaK.js": {
+    "file": "assets/preload-helper-BdlTWWaK.js",
     "name": "preload-helper"
   },
-  "_processing-button-BktqWeNG.js": {
-    "file": "assets/processing-button-BktqWeNG.js",
+  "_processing-button-C4QztmaG.js": {
+    "file": "assets/processing-button-C4QztmaG.js",
     "name": "processing-button",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -674,8 +674,8 @@
       "_compiler-runtime-BGETZSnf.js"
     ]
   },
-  "_radio-group-D7DAPLU0.js": {
-    "file": "assets/radio-group-D7DAPLU0.js",
+  "_radio-group-DGLYcTMW.js": {
+    "file": "assets/radio-group-DGLYcTMW.js",
     "name": "radio-group",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -746,18 +746,18 @@
       "_createLucideIcon-Pz103q52.js"
     ]
   },
-  "_searcable-select-BdU-G-n6.js": {
-    "file": "assets/searcable-select-BdU-G-n6.js",
+  "_searcable-select-CIu_2bbY.js": {
+    "file": "assets/searcable-select-CIu_2bbY.js",
     "name": "searcable-select",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
-      "_form-input-with-icon-C-MVblGZ.js"
+      "_form-input-with-icon-S6qsx2PK.js"
     ]
   },
-  "_select-DwSrpoRV.js": {
-    "file": "assets/select-DwSrpoRV.js",
+  "_select-BA4JpFC1.js": {
+    "file": "assets/select-BA4JpFC1.js",
     "name": "select",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
@@ -848,15 +848,15 @@
       "_utils-BNhDZxi-.js"
     ]
   },
-  "_unassigned-roster-card-Bi9fQVrY.js": {
-    "file": "assets/unassigned-roster-card-Bi9fQVrY.js",
+  "_unassigned-roster-card-j9Hld9sg.js": {
+    "file": "assets/unassigned-roster-card-j9Hld9sg.js",
     "name": "unassigned-roster-card",
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
       "_stateColors-xK_OaDAi.js",
-      "_add-to-pool-dialog-B4ozocCQ.js"
+      "_add-to-pool-dialog-Bzw-JVWs.js"
     ]
   },
   "_use-two-factor-auth-Bj4mjtoy.js": {
@@ -910,7 +910,7 @@
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-Cs9dC06R.css",
+    "file": "assets/app-0Asxpkhq.css",
     "name": "app",
     "names": [
       "app.css"
@@ -919,14 +919,14 @@
     "isEntry": true
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-CmGdFC20.js",
+    "file": "assets/app-DHGPkibq.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
-      "_preload-helper-B6JZccWF.js",
+      "_preload-helper-BdlTWWaK.js",
       "_compiler-runtime-BGETZSnf.js",
       "_react-dom-DvhNt5Cn.js",
       "_es2015-Bm66B9VH.js",
@@ -987,11 +987,12 @@
       "resources/js/pages/player/player-form.tsx",
       "resources/js/pages/player/player-index.tsx",
       "resources/js/pages/player/player-list.tsx",
+      "resources/js/pages/player/player-preview.tsx",
       "resources/js/pages/player/player-search.tsx",
       "resources/js/pages/player/player-view-stats.tsx",
       "resources/js/pages/player/player-view.tsx",
       "resources/js/pages/roster/builder/add-player-dialog.tsx",
-      "_add-roster-official-dialog-CtBLMJeX.js",
+      "_add-roster-official-dialog-E97xBUes.js",
       "resources/js/pages/roster/builder/official-builder.tsx",
       "resources/js/pages/roster/builder/player-builder.tsx",
       "resources/js/pages/roster/builder/roster-submission.tsx",
@@ -999,7 +1000,7 @@
       "resources/js/pages/roster/players/roster-replacement-history.tsx",
       "resources/js/pages/roster/replacement/member-display.tsx",
       "resources/js/pages/roster/replacement/replacement-ui.tsx",
-      "_player-approve-9bcQcqox.js",
+      "_player-approve-BWb59cg-.js",
       "resources/js/pages/roster/review/player-replace.tsx",
       "resources/js/pages/roster/review/player-review.tsx",
       "resources/js/pages/roster/review/player-sidebar.tsx",
@@ -1021,7 +1022,7 @@
       "resources/js/pages/tournament/archive-tournament.tsx",
       "resources/js/pages/tournament/competition/accreditation/accreditation-index.tsx",
       "resources/js/pages/tournament/competition/accreditation/process-accreditation.tsx",
-      "_add-to-pool-dialog-B4ozocCQ.js",
+      "_add-to-pool-dialog-Bzw-JVWs.js",
       "_card-certificate-link-BP9PcsrV.js",
       "resources/js/pages/tournament/competition/certificates/certificate-index.tsx",
       "resources/js/pages/tournament/competition/certificates/certificate-roster.tsx",
@@ -1035,15 +1036,15 @@
       "resources/js/pages/tournament/competition/empty-pool.tsx",
       "resources/js/pages/tournament/competition/final-fixture.tsx",
       "resources/js/pages/tournament/competition/fixture-index.tsx",
-      "_fixture-lock-CSjV8yoz.js",
+      "_fixture-lock-e-pivt2b.js",
       "resources/js/pages/tournament/competition/generate-fixtures.tsx",
       "resources/js/pages/tournament/competition/id-card-issuer.tsx",
       "resources/js/pages/tournament/competition/knockout-fixtures.tsx",
-      "_match-result-update-dialog-form-CqJp2E3M.js",
+      "_match-result-update-dialog-form-B4uy_eJG.js",
       "resources/js/pages/tournament/competition/match-result-update.tsx",
       "resources/js/pages/tournament/competition/pool-builder.tsx",
       "resources/js/pages/tournament/competition/pool-index.tsx",
-      "_pool-lock-BzPFIetH.js",
+      "_pool-lock-Dw-7Ieen.js",
       "resources/js/pages/tournament/competition/rosters/official-review-card.tsx",
       "resources/js/pages/tournament/competition/rosters/player-review-card.tsx",
       "resources/js/pages/tournament/competition/rosters/roster-list.tsx",
@@ -1058,7 +1059,7 @@
       "resources/js/pages/tournament/competition/standings/standings-index.tsx",
       "resources/js/pages/tournament/competition/tournament-competition-card.tsx",
       "resources/js/pages/tournament/competition/tournament-competition-status.tsx",
-      "_unassigned-roster-card-Bi9fQVrY.js",
+      "_unassigned-roster-card-j9Hld9sg.js",
       "resources/js/pages/tournament/competition-standings/competition-standings.tsx",
       "resources/js/pages/tournament/competition-standings/finalists-display.tsx",
       "resources/js/pages/tournament/tc-old.tsx",
@@ -1070,7 +1071,7 @@
     ]
   },
   "resources/js/pages/auth/confirm-password.tsx": {
-    "file": "assets/confirm-password-BjJ8-lhm.js",
+    "file": "assets/confirm-password-HDm2DaIg.js",
     "name": "confirm-password",
     "src": "resources/js/pages/auth/confirm-password.tsx",
     "isDynamicEntry": true,
@@ -1078,7 +1079,7 @@
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_password-input-BXw2m7BV.js",
+      "_password-input-BZ_RDWLz.js",
       "resources/js/app.tsx",
       "_input-error-Cxp6NWUI.js",
       "_label-WFv_5LWQ.js",
@@ -1087,7 +1088,7 @@
     ]
   },
   "resources/js/pages/auth/forgot-password.tsx": {
-    "file": "assets/forgot-password-Cxtaw52q.js",
+    "file": "assets/forgot-password-e59l7U04.js",
     "name": "forgot-password",
     "src": "resources/js/pages/auth/forgot-password.tsx",
     "isDynamicEntry": true,
@@ -1104,7 +1105,7 @@
     ]
   },
   "resources/js/pages/auth/login-new.tsx": {
-    "file": "assets/login-new-qO5SWNTs.js",
+    "file": "assets/login-new-C73-vROU.js",
     "name": "login-new",
     "src": "resources/js/pages/auth/login-new.tsx",
     "isDynamicEntry": true,
@@ -1120,11 +1121,11 @@
       "_spinner-CHUD2id6.js",
       "_text-link-CLOsB6GL.js",
       "_password-CB_NxgQN.js",
-      "_form-input-with-icon-C-MVblGZ.js"
+      "_form-input-with-icon-S6qsx2PK.js"
     ]
   },
   "resources/js/pages/auth/login.tsx": {
-    "file": "assets/login-BwEzwvWJ.js",
+    "file": "assets/login-CCumXsQ1.js",
     "name": "login",
     "src": "resources/js/pages/auth/login.tsx",
     "isDynamicEntry": true,
@@ -1141,11 +1142,11 @@
       "_text-link-CLOsB6GL.js",
       "_password-CB_NxgQN.js",
       "_form-label-BUo_wXKa.js",
-      "_form-input-with-icon-C-MVblGZ.js"
+      "_form-input-with-icon-S6qsx2PK.js"
     ]
   },
   "resources/js/pages/auth/register.tsx": {
-    "file": "assets/register-CngKOg62.js",
+    "file": "assets/register-CG_eo56Z.js",
     "name": "register",
     "src": "resources/js/pages/auth/register.tsx",
     "isDynamicEntry": true,
@@ -1153,7 +1154,7 @@
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_password-input-BXw2m7BV.js",
+      "_password-input-BZ_RDWLz.js",
       "_wayfinder-Dp7PqxvV.js",
       "resources/js/app.tsx",
       "_input-error-Cxp6NWUI.js",
@@ -1163,7 +1164,7 @@
     ]
   },
   "resources/js/pages/auth/reset-password.tsx": {
-    "file": "assets/reset-password-D_6Nu9ce.js",
+    "file": "assets/reset-password-Dk6sDgEb.js",
     "name": "reset-password",
     "src": "resources/js/pages/auth/reset-password.tsx",
     "isDynamicEntry": true,
@@ -1171,7 +1172,7 @@
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_password-input-BXw2m7BV.js",
+      "_password-input-BZ_RDWLz.js",
       "resources/js/app.tsx",
       "_input-error-Cxp6NWUI.js",
       "_label-WFv_5LWQ.js",
@@ -1180,7 +1181,7 @@
     ]
   },
   "resources/js/pages/auth/two-factor-challenge.tsx": {
-    "file": "assets/two-factor-challenge-CKxGhv9f.js",
+    "file": "assets/two-factor-challenge-hHPW1ATY.js",
     "name": "two-factor-challenge",
     "src": "resources/js/pages/auth/two-factor-challenge.tsx",
     "isDynamicEntry": true,
@@ -1194,7 +1195,7 @@
     ]
   },
   "resources/js/pages/auth/verify-email.tsx": {
-    "file": "assets/verify-email-slCfnNsX.js",
+    "file": "assets/verify-email-BJMUuMwB.js",
     "name": "verify-email",
     "src": "resources/js/pages/auth/verify-email.tsx",
     "isDynamicEntry": true,
@@ -1219,7 +1220,7 @@
     ]
   },
   "resources/js/pages/compliance/access-control/role-index.tsx": {
-    "file": "assets/role-index-D-Y8Isi3.js",
+    "file": "assets/role-index-PyNOfIz2.js",
     "name": "role-index",
     "src": "resources/js/pages/compliance/access-control/role-index.tsx",
     "isDynamicEntry": true,
@@ -1252,7 +1253,7 @@
     ]
   },
   "resources/js/pages/compliance/access-control/user-change-password.tsx": {
-    "file": "assets/user-change-password-C-8FAeXR.js",
+    "file": "assets/user-change-password-CHK-cOEV.js",
     "name": "user-change-password",
     "src": "resources/js/pages/compliance/access-control/user-change-password.tsx",
     "isDynamicEntry": true,
@@ -1262,13 +1263,13 @@
       "_compiler-runtime-BGETZSnf.js",
       "_key-BmKp_9hw.js",
       "resources/js/app.tsx",
-      "_dialog-form-button-B8DMUxeP.js",
+      "_dialog-form-button-D0rcq9ay.js",
       "_form-input-DwDHF-cZ.js",
-      "_dialog-CRfF30la.js"
+      "_dialog-DabZ2fYF.js"
     ]
   },
   "resources/js/pages/compliance/access-control/user-create.tsx": {
-    "file": "assets/user-create-CNJI5uDB.js",
+    "file": "assets/user-create-C_Zuxbdi.js",
     "name": "user-create",
     "src": "resources/js/pages/compliance/access-control/user-create.tsx",
     "isDynamicEntry": true,
@@ -1284,13 +1285,13 @@
       "_page-header-DQitr-Tb.js",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_searcable-select-BdU-G-n6.js",
-      "_field-C7JXjJdF.js",
-      "_radio-group-D7DAPLU0.js"
+      "_searcable-select-CIu_2bbY.js",
+      "_field-CnvTMwk2.js",
+      "_radio-group-DGLYcTMW.js"
     ]
   },
   "resources/js/pages/compliance/access-control/user-deactivate.tsx": {
-    "file": "assets/user-deactivate-CF-bg6Si.js",
+    "file": "assets/user-deactivate-BVg3gA2K.js",
     "name": "user-deactivate",
     "src": "resources/js/pages/compliance/access-control/user-deactivate.tsx",
     "isDynamicEntry": true,
@@ -1303,7 +1304,7 @@
     ]
   },
   "resources/js/pages/compliance/access-control/user-edit.tsx": {
-    "file": "assets/user-edit-CG6Sb5zG.js",
+    "file": "assets/user-edit-D8gAhq5U.js",
     "name": "user-edit",
     "src": "resources/js/pages/compliance/access-control/user-edit.tsx",
     "isDynamicEntry": true,
@@ -1321,28 +1322,28 @@
     ]
   },
   "resources/js/pages/compliance/access-control/user-index.tsx": {
-    "file": "assets/user-index-BJXr1EFU.js",
+    "file": "assets/user-index-z1hx8RQ5.js",
     "name": "user-index",
     "src": "resources/js/pages/compliance/access-control/user-index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_app-pagination-C5rl4pN6.js",
+      "_app-pagination-BXjFCtvV.js",
       "_table-row-actions-BMBl4dUh.js",
       "_user-plus-LNgE4y7y.js",
       "resources/js/app.tsx",
-      "_form-input-with-icon-C-MVblGZ.js",
+      "_form-input-with-icon-S6qsx2PK.js",
       "_page-header-DQitr-Tb.js",
       "resources/js/pages/compliance/compliance-index.tsx",
-      "_form-select-C2vwRfBK.js",
+      "_form-select-DDexDM08.js",
       "_link-button-BUZbXLAg.js",
       "_row-first-column-BIoHoQun.js",
       "_table-container-e9FtueTs.js"
     ]
   },
   "resources/js/pages/compliance/audit-log-index.tsx": {
-    "file": "assets/audit-log-index-BhtB3bzb.js",
+    "file": "assets/audit-log-index-B5lUtXVX.js",
     "name": "audit-log-index",
     "src": "resources/js/pages/compliance/audit-log-index.tsx",
     "isDynamicEntry": true,
@@ -1353,7 +1354,7 @@
     ]
   },
   "resources/js/pages/compliance/compliance-index.tsx": {
-    "file": "assets/compliance-index-cTllMhDN.js",
+    "file": "assets/compliance-index-1w6_5Ix5.js",
     "name": "compliance-index",
     "src": "resources/js/pages/compliance/compliance-index.tsx",
     "isDynamicEntry": true,
@@ -1368,7 +1369,7 @@
     ]
   },
   "resources/js/pages/compliance/organization/org-create.tsx": {
-    "file": "assets/org-create-D7HPzmKk.js",
+    "file": "assets/org-create-D5Xoz-2u.js",
     "name": "org-create",
     "src": "resources/js/pages/compliance/organization/org-create.tsx",
     "isDynamicEntry": true,
@@ -1383,7 +1384,7 @@
     ]
   },
   "resources/js/pages/compliance/organization/org-edit.tsx": {
-    "file": "assets/org-edit-eu5WhiOI.js",
+    "file": "assets/org-edit-481HGM01.js",
     "name": "org-edit",
     "src": "resources/js/pages/compliance/organization/org-edit.tsx",
     "isDynamicEntry": true,
@@ -1400,7 +1401,7 @@
     ]
   },
   "resources/js/pages/compliance/organization/org-form.tsx": {
-    "file": "assets/org-form-BELZlylx.js",
+    "file": "assets/org-form-CRXKNSNI.js",
     "name": "org-form",
     "src": "resources/js/pages/compliance/organization/org-form.tsx",
     "isDynamicEntry": true,
@@ -1409,18 +1410,18 @@
       "_compiler-runtime-BGETZSnf.js",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_form-select-C2vwRfBK.js"
+      "_form-select-DDexDM08.js"
     ]
   },
   "resources/js/pages/compliance/organization/org-index.tsx": {
-    "file": "assets/org-index-BRQOvIF4.js",
+    "file": "assets/org-index-DeP_smK1.js",
     "name": "org-index",
     "src": "resources/js/pages/compliance/organization/org-index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_app-pagination-C5rl4pN6.js",
+      "_app-pagination-BXjFCtvV.js",
       "_plus-Bu7SQM-7.js",
       "_table-row-actions-BMBl4dUh.js",
       "resources/js/app.tsx",
@@ -1432,7 +1433,7 @@
     ]
   },
   "resources/js/pages/compliance/state-index.tsx": {
-    "file": "assets/state-index-B-30bZTe.js",
+    "file": "assets/state-index-Cv02DVue.js",
     "name": "state-index",
     "src": "resources/js/pages/compliance/state-index.tsx",
     "isDynamicEntry": true,
@@ -1444,7 +1445,7 @@
     ]
   },
   "resources/js/pages/compliance/tournament-categories/category-create-dialog.tsx": {
-    "file": "assets/category-create-dialog-Dk8DteVd.js",
+    "file": "assets/category-create-dialog-LmvyElFD.js",
     "name": "category-create-dialog",
     "src": "resources/js/pages/compliance/tournament-categories/category-create-dialog.tsx",
     "isDynamicEntry": true,
@@ -1455,24 +1456,24 @@
       "_plus-Bu7SQM-7.js",
       "_wayfinder-Dp7PqxvV.js",
       "resources/js/app.tsx",
-      "_dialog-form-button-B8DMUxeP.js",
+      "_dialog-form-button-D0rcq9ay.js",
       "_form-input-DwDHF-cZ.js",
-      "_dialog-CRfF30la.js"
+      "_dialog-DabZ2fYF.js"
     ]
   },
   "resources/js/pages/compliance/tournament-categories/category-edit-dialog.tsx": {
-    "file": "assets/category-edit-dialog-DapK6Htz.js",
+    "file": "assets/category-edit-dialog-CAbQ0zNH.js",
     "name": "category-edit-dialog",
     "src": "resources/js/pages/compliance/tournament-categories/category-edit-dialog.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_dialog-CRfF30la.js"
+      "_dialog-DabZ2fYF.js"
     ]
   },
   "resources/js/pages/compliance/tournament-categories/category-index.tsx": {
-    "file": "assets/category-index-BPDpLeJ2.js",
+    "file": "assets/category-index-Bre5KIRP.js",
     "name": "category-index",
     "src": "resources/js/pages/compliance/tournament-categories/category-index.tsx",
     "isDynamicEntry": true,
@@ -1500,7 +1501,7 @@
     ]
   },
   "resources/js/pages/official/official-create.tsx": {
-    "file": "assets/official-create-bltYxhYf.js",
+    "file": "assets/official-create-Cc-yyuj2.js",
     "name": "official-create",
     "src": "resources/js/pages/official/official-create.tsx",
     "isDynamicEntry": true,
@@ -1514,7 +1515,7 @@
     ]
   },
   "resources/js/pages/official/official-edit.tsx": {
-    "file": "assets/official-edit-BWJlRz9V.js",
+    "file": "assets/official-edit-BBgX2L9J.js",
     "name": "official-edit",
     "src": "resources/js/pages/official/official-edit.tsx",
     "isDynamicEntry": true,
@@ -1528,7 +1529,7 @@
     ]
   },
   "resources/js/pages/official/official-form.tsx": {
-    "file": "assets/official-form-DhtQRiAO.js",
+    "file": "assets/official-form-CL_Jm35i.js",
     "name": "official-form",
     "src": "resources/js/pages/official/official-form.tsx",
     "isDynamicEntry": true,
@@ -1541,12 +1542,12 @@
       "resources/js/app.tsx",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_form-radio-BUX4zLUt.js",
-      "_form-select-C2vwRfBK.js"
+      "_form-radio-naTuPYDu.js",
+      "_form-select-DDexDM08.js"
     ]
   },
   "resources/js/pages/official/official-index.tsx": {
-    "file": "assets/official-index-nDWV1BPi.js",
+    "file": "assets/official-index-BUEZR9p4.js",
     "name": "official-index",
     "src": "resources/js/pages/official/official-index.tsx",
     "isDynamicEntry": true,
@@ -1563,7 +1564,7 @@
     ]
   },
   "resources/js/pages/official/official-search.tsx": {
-    "file": "assets/official-search-DqE4DKhc.js",
+    "file": "assets/official-search-BgFrb-fc.js",
     "name": "official-search",
     "src": "resources/js/pages/official/official-search.tsx",
     "isDynamicEntry": true,
@@ -1571,15 +1572,15 @@
       "_jsx-runtime-DUAcabCT.js",
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "_loader-DiHXLQFy.js",
       "resources/js/app.tsx",
-      "_field-C7JXjJdF.js",
-      "_input-group-dUdXmgjU.js"
+      "_field-CnvTMwk2.js",
+      "_input-group-CRBggIdw.js"
     ]
   },
   "resources/js/pages/official/official-view.tsx": {
-    "file": "assets/official-view-DrrKwtkT.js",
+    "file": "assets/official-view-teXZ-52z.js",
     "name": "official-view",
     "src": "resources/js/pages/official/official-view.tsx",
     "isDynamicEntry": true,
@@ -1593,7 +1594,7 @@
     ]
   },
   "resources/js/pages/player/player-ban.tsx": {
-    "file": "assets/player-ban-dH4NVLP7.js",
+    "file": "assets/player-ban-405Vay7g.js",
     "name": "player-ban",
     "src": "resources/js/pages/player/player-ban.tsx",
     "isDynamicEntry": true,
@@ -1606,7 +1607,7 @@
     ]
   },
   "resources/js/pages/player/player-create.tsx": {
-    "file": "assets/player-create-CEsznaL5.js",
+    "file": "assets/player-create-BhbLU05o.js",
     "name": "player-create",
     "src": "resources/js/pages/player/player-create.tsx",
     "isDynamicEntry": true,
@@ -1620,7 +1621,7 @@
     ]
   },
   "resources/js/pages/player/player-edit.tsx": {
-    "file": "assets/player-edit-DvdfF83V.js",
+    "file": "assets/player-edit-DxVoHrh0.js",
     "name": "player-edit",
     "src": "resources/js/pages/player/player-edit.tsx",
     "isDynamicEntry": true,
@@ -1635,13 +1636,13 @@
       "_page-header-DQitr-Tb.js",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_form-radio-BUX4zLUt.js",
-      "_form-select-C2vwRfBK.js",
-      "_form-checkbox-BaooTS5K.js"
+      "_form-radio-naTuPYDu.js",
+      "_form-select-DDexDM08.js",
+      "_form-checkbox-Bp1WXP5D.js"
     ]
   },
   "resources/js/pages/player/player-form.tsx": {
-    "file": "assets/player-form-CFSZOwEW.js",
+    "file": "assets/player-form-u-2LGSyx.js",
     "name": "player-form",
     "src": "resources/js/pages/player/player-form.tsx",
     "isDynamicEntry": true,
@@ -1654,13 +1655,13 @@
       "resources/js/app.tsx",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_form-radio-BUX4zLUt.js",
-      "_form-select-C2vwRfBK.js",
-      "_form-checkbox-BaooTS5K.js"
+      "_form-radio-naTuPYDu.js",
+      "_form-select-DDexDM08.js",
+      "_form-checkbox-Bp1WXP5D.js"
     ]
   },
   "resources/js/pages/player/player-index.tsx": {
-    "file": "assets/player-index-DgOuN7EW.js",
+    "file": "assets/player-index-DmTFEukE.js",
     "name": "player-index",
     "src": "resources/js/pages/player/player-index.tsx",
     "isDynamicEntry": true,
@@ -1678,7 +1679,7 @@
     ]
   },
   "resources/js/pages/player/player-list.tsx": {
-    "file": "assets/player-list-C9UUg9Cn.js",
+    "file": "assets/player-list-d8BqvwAt.js",
     "name": "player-list",
     "src": "resources/js/pages/player/player-list.tsx",
     "isDynamicEntry": true,
@@ -1686,24 +1687,34 @@
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
-      "_app-pagination-C5rl4pN6.js",
+      "_app-pagination-BXjFCtvV.js",
       "_table-row-actions-BMBl4dUh.js",
       "resources/js/app.tsx",
       "_table-container-e9FtueTs.js"
     ]
   },
+  "resources/js/pages/player/player-preview.tsx": {
+    "file": "assets/player-preview-B1x_hmCH.js",
+    "name": "player-preview",
+    "src": "resources/js/pages/player/player-preview.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-DUAcabCT.js",
+      "_compiler-runtime-BGETZSnf.js"
+    ]
+  },
   "resources/js/pages/player/player-search.tsx": {
-    "file": "assets/player-search-dV_fgFQO.js",
+    "file": "assets/player-search-DiQ8Dyc-.js",
     "name": "player-search",
     "src": "resources/js/pages/player/player-search.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
       "_compiler-runtime-BGETZSnf.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "resources/js/app.tsx",
-      "_field-C7JXjJdF.js",
-      "_input-group-dUdXmgjU.js"
+      "_field-CnvTMwk2.js",
+      "_input-group-CRBggIdw.js"
     ]
   },
   "resources/js/pages/player/player-view-stats.tsx": {
@@ -1718,7 +1729,7 @@
     ]
   },
   "resources/js/pages/player/player-view.tsx": {
-    "file": "assets/player-view-yxB0Q0wD.js",
+    "file": "assets/player-view-EKBcmZ0z.js",
     "name": "player-view",
     "src": "resources/js/pages/player/player-view.tsx",
     "isDynamicEntry": true,
@@ -1735,7 +1746,7 @@
     ]
   },
   "resources/js/pages/roster/builder/add-player-dialog.tsx": {
-    "file": "assets/add-player-dialog-DPuK3rld.js",
+    "file": "assets/add-player-dialog-DaRRmQju.js",
     "name": "add-player-dialog",
     "src": "resources/js/pages/roster/builder/add-player-dialog.tsx",
     "isDynamicEntry": true,
@@ -1746,12 +1757,12 @@
       "_rosterplayers-DAnqoUxn.js",
       "resources/js/app.tsx",
       "_label-WFv_5LWQ.js",
-      "_dialog-CRfF30la.js",
-      "_field-C7JXjJdF.js"
+      "_dialog-DabZ2fYF.js",
+      "_field-CnvTMwk2.js"
     ]
   },
   "resources/js/pages/roster/builder/official-builder.tsx": {
-    "file": "assets/official-builder-9B0NBlfX.js",
+    "file": "assets/official-builder-CPbCC8NU.js",
     "name": "official-builder",
     "src": "resources/js/pages/roster/builder/official-builder.tsx",
     "isDynamicEntry": true,
@@ -1764,7 +1775,7 @@
       "_user-plus-LNgE4y7y.js",
       "_rosterofficials--ssG7vlT.js",
       "resources/js/app.tsx",
-      "_add-roster-official-dialog-CtBLMJeX.js"
+      "_add-roster-official-dialog-E97xBUes.js"
     ]
   },
   "resources/js/pages/roster/builder/player-builder.tsx": {
@@ -1774,7 +1785,7 @@
     "isDynamicEntry": true
   },
   "resources/js/pages/roster/builder/roster-submission.tsx": {
-    "file": "assets/roster-submission-D9f3k1N2.js",
+    "file": "assets/roster-submission-BmhrK2Yx.js",
     "name": "roster-submission",
     "src": "resources/js/pages/roster/builder/roster-submission.tsx",
     "isDynamicEntry": true,
@@ -1799,7 +1810,7 @@
     ]
   },
   "resources/js/pages/roster/players/roster-replacement-history.tsx": {
-    "file": "assets/roster-replacement-history-fKp7ecHa.js",
+    "file": "assets/roster-replacement-history-CRIEuyza.js",
     "name": "roster-replacement-history",
     "src": "resources/js/pages/roster/players/roster-replacement-history.tsx",
     "isDynamicEntry": true,
@@ -1833,7 +1844,7 @@
     ]
   },
   "resources/js/pages/roster/review/player-replace.tsx": {
-    "file": "assets/player-replace-CQZ_evW6.js",
+    "file": "assets/player-replace-vp34L516.js",
     "name": "player-replace",
     "src": "resources/js/pages/roster/review/player-replace.tsx",
     "isDynamicEntry": true,
@@ -1845,7 +1856,7 @@
     ]
   },
   "resources/js/pages/roster/review/player-review.tsx": {
-    "file": "assets/player-review-C_vCqdZL.js",
+    "file": "assets/player-review-D8PVNXGZ.js",
     "name": "player-review",
     "src": "resources/js/pages/roster/review/player-review.tsx",
     "isDynamicEntry": true,
@@ -1855,7 +1866,7 @@
       "_circle-check-big-DG7y_jLH.js",
       "_info-BhFaG43b.js",
       "resources/js/app.tsx",
-      "_player-approve-9bcQcqox.js"
+      "_player-approve-BWb59cg-.js"
     ]
   },
   "resources/js/pages/roster/review/player-sidebar.tsx": {
@@ -1872,7 +1883,7 @@
     ]
   },
   "resources/js/pages/roster/review/roster-member-replace.tsx": {
-    "file": "assets/roster-member-replace-kwNJi_ce.js",
+    "file": "assets/roster-member-replace-BqTHH0LO.js",
     "name": "roster-member-replace",
     "src": "resources/js/pages/roster/review/roster-member-replace.tsx",
     "isDynamicEntry": true,
@@ -1881,7 +1892,7 @@
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
       "_createLucideIcon-Pz103q52.js",
-      "_select-DwSrpoRV.js",
+      "_select-BA4JpFC1.js",
       "_circle-check-big-DG7y_jLH.js",
       "_lock-Cimyf840.js",
       "_user-plus-LNgE4y7y.js",
@@ -1895,7 +1906,7 @@
     ]
   },
   "resources/js/pages/roster/review/roster-review-simple.tsx": {
-    "file": "assets/roster-review-simple-CjMVIsJe.js",
+    "file": "assets/roster-review-simple-DaHYCB8Q.js",
     "name": "roster-review-simple",
     "src": "resources/js/pages/roster/review/roster-review-simple.tsx",
     "isDynamicEntry": true,
@@ -1909,7 +1920,7 @@
     ]
   },
   "resources/js/pages/roster/review/roster-review.tsx": {
-    "file": "assets/roster-review-BkAd-0GS.js",
+    "file": "assets/roster-review-ks0XxGpK.js",
     "name": "roster-review",
     "src": "resources/js/pages/roster/review/roster-review.tsx",
     "isDynamicEntry": true,
@@ -1925,7 +1936,7 @@
     ]
   },
   "resources/js/pages/roster/roster-builder.tsx": {
-    "file": "assets/roster-builder-3zhwSGB3.js",
+    "file": "assets/roster-builder-DLHkZXfz.js",
     "name": "roster-builder",
     "src": "resources/js/pages/roster/roster-builder.tsx",
     "isDynamicEntry": true,
@@ -1941,17 +1952,17 @@
       "_players-LJnxiAYl.js",
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js",
-      "_radio-group-D7DAPLU0.js",
-      "_form-radio-BUX4zLUt.js",
-      "_input-group-dUdXmgjU.js",
-      "_processing-button-BktqWeNG.js",
+      "_radio-group-DGLYcTMW.js",
+      "_form-radio-naTuPYDu.js",
+      "_input-group-CRBggIdw.js",
+      "_processing-button-C4QztmaG.js",
       "resources/js/pages/roster/builder/official-builder.tsx",
       "resources/js/pages/roster/builder/roster-submission.tsx",
       "resources/js/pages/roster/roster-player-create-dialog.tsx"
     ]
   },
   "resources/js/pages/roster/roster-create.tsx": {
-    "file": "assets/roster-create-BWnKVYHz.js",
+    "file": "assets/roster-create-Du0W2qSI.js",
     "name": "roster-create",
     "src": "resources/js/pages/roster/roster-create.tsx",
     "isDynamicEntry": true,
@@ -1964,9 +1975,9 @@
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js",
       "_form-input-DwDHF-cZ.js",
-      "_form-radio-BUX4zLUt.js",
-      "_form-select-C2vwRfBK.js",
-      "_processing-button-BktqWeNG.js"
+      "_form-radio-naTuPYDu.js",
+      "_form-select-DDexDM08.js",
+      "_processing-button-C4QztmaG.js"
     ]
   },
   "resources/js/pages/roster/roster-edit.tsx": {
@@ -1980,7 +1991,7 @@
     ]
   },
   "resources/js/pages/roster/roster-index.tsx": {
-    "file": "assets/roster-index-Q-FvZlPX.js",
+    "file": "assets/roster-index-CMadWQFd.js",
     "name": "roster-index",
     "src": "resources/js/pages/roster/roster-index.tsx",
     "isDynamicEntry": true,
@@ -2009,7 +2020,7 @@
     ]
   },
   "resources/js/pages/roster/roster-player-create-dialog.tsx": {
-    "file": "assets/roster-player-create-dialog-Bu9D4P_-.js",
+    "file": "assets/roster-player-create-dialog-BkULRasD.js",
     "name": "roster-player-create-dialog",
     "src": "resources/js/pages/roster/roster-player-create-dialog.tsx",
     "isDynamicEntry": true,
@@ -2022,15 +2033,15 @@
       "_players-LJnxiAYl.js",
       "resources/js/app.tsx",
       "_form-input-DwDHF-cZ.js",
-      "_dialog-CRfF30la.js",
+      "_dialog-DabZ2fYF.js",
       "_form-card-RwtMbNjb.js",
-      "_form-radio-BUX4zLUt.js",
-      "_form-select-C2vwRfBK.js",
-      "_form-checkbox-BaooTS5K.js"
+      "_form-radio-naTuPYDu.js",
+      "_form-select-DDexDM08.js",
+      "_form-checkbox-Bp1WXP5D.js"
     ]
   },
   "resources/js/pages/roster/roster-show.tsx": {
-    "file": "assets/roster-show-OubxRW6b.js",
+    "file": "assets/roster-show-L4nbiKWL.js",
     "name": "roster-show",
     "src": "resources/js/pages/roster/roster-show.tsx",
     "isDynamicEntry": true,
@@ -2052,7 +2063,7 @@
     ]
   },
   "resources/js/pages/settings/appearance.tsx": {
-    "file": "assets/appearance-DjcfkOf5.js",
+    "file": "assets/appearance-DfC01nKf.js",
     "name": "appearance",
     "src": "resources/js/pages/settings/appearance.tsx",
     "isDynamicEntry": true,
@@ -2066,7 +2077,7 @@
     ]
   },
   "resources/js/pages/settings/profile.tsx": {
-    "file": "assets/profile-DAZos6Ow.js",
+    "file": "assets/profile-Dm_I6G68.js",
     "name": "profile",
     "src": "resources/js/pages/settings/profile.tsx",
     "isDynamicEntry": true,
@@ -2082,7 +2093,7 @@
     ]
   },
   "resources/js/pages/settings/security.tsx": {
-    "file": "assets/security-CMaDONX5.js",
+    "file": "assets/security-SKl15GRC.js",
     "name": "security",
     "src": "resources/js/pages/settings/security.tsx",
     "isDynamicEntry": true,
@@ -2094,7 +2105,7 @@
       "_dist-RDu3SUJ-.js",
       "_createLucideIcon-Pz103q52.js",
       "_check-BdmZf7Zp.js",
-      "_password-input-BXw2m7BV.js",
+      "_password-input-BZ_RDWLz.js",
       "_eye-BV-lJRBz.js",
       "_wayfinder-Dp7PqxvV.js",
       "resources/js/app.tsx",
@@ -2102,11 +2113,11 @@
       "_label-WFv_5LWQ.js",
       "_spinner-CHUD2id6.js",
       "_use-two-factor-auth-Bj4mjtoy.js",
-      "_dialog-CRfF30la.js"
+      "_dialog-DabZ2fYF.js"
     ]
   },
   "resources/js/pages/tournament/add-venue-dialog.tsx": {
-    "file": "assets/add-venue-dialog-CoWmqcYW.js",
+    "file": "assets/add-venue-dialog-Doe-_jyf.js",
     "name": "add-venue-dialog",
     "src": "resources/js/pages/tournament/add-venue-dialog.tsx",
     "isDynamicEntry": true,
@@ -2117,12 +2128,12 @@
       "_wayfinder-Dp7PqxvV.js",
       "resources/js/app.tsx",
       "_form-input-DwDHF-cZ.js",
-      "_dialog-CRfF30la.js",
-      "_form-select-C2vwRfBK.js"
+      "_dialog-DabZ2fYF.js",
+      "_form-select-DDexDM08.js"
     ]
   },
   "resources/js/pages/tournament/annual-tournament.tsx": {
-    "file": "assets/annual-tournament-9IuMTxro.js",
+    "file": "assets/annual-tournament-D6ESrWdh.js",
     "name": "annual-tournament",
     "src": "resources/js/pages/tournament/annual-tournament.tsx",
     "isDynamicEntry": true,
@@ -2134,7 +2145,7 @@
     ]
   },
   "resources/js/pages/tournament/archive-tournament.tsx": {
-    "file": "assets/archive-tournament-B0vQqWMX.js",
+    "file": "assets/archive-tournament-BZQ_Cxvr.js",
     "name": "archive-tournament",
     "src": "resources/js/pages/tournament/archive-tournament.tsx",
     "isDynamicEntry": true,
@@ -2169,7 +2180,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/accreditation/accreditation-index.tsx": {
-    "file": "assets/accreditation-index-BmrfQLVY.js",
+    "file": "assets/accreditation-index-D4UKIjoV.js",
     "name": "accreditation-index",
     "src": "resources/js/pages/tournament/competition/accreditation/accreditation-index.tsx",
     "isDynamicEntry": true,
@@ -2198,7 +2209,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/certificates/certificate-index.tsx": {
-    "file": "assets/certificate-index-PPtjCUax.js",
+    "file": "assets/certificate-index-ByeThqVT.js",
     "name": "certificate-index",
     "src": "resources/js/pages/tournament/competition/certificates/certificate-index.tsx",
     "isDynamicEntry": true,
@@ -2218,13 +2229,13 @@
     ]
   },
   "resources/js/pages/tournament/competition/certificates/certificate-roster.tsx": {
-    "file": "assets/certificate-roster-D2RY1hZZ.js",
+    "file": "assets/certificate-roster-CLaMREnP.js",
     "name": "certificate-roster",
     "src": "resources/js/pages/tournament/competition/certificates/certificate-roster.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-DUAcabCT.js",
-      "_preload-helper-B6JZccWF.js",
+      "_preload-helper-BdlTWWaK.js",
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
       "_download-pLXwP5Bx.js",
@@ -2313,7 +2324,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/empty-pool.tsx": {
-    "file": "assets/empty-pool-B7G0AllR.js",
+    "file": "assets/empty-pool-B8IDJM5i.js",
     "name": "empty-pool",
     "src": "resources/js/pages/tournament/competition/empty-pool.tsx",
     "isDynamicEntry": true,
@@ -2331,7 +2342,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/final-fixture.tsx": {
-    "file": "assets/final-fixture-BKf3h0_3.js",
+    "file": "assets/final-fixture-De7s9AzM.js",
     "name": "final-fixture",
     "src": "resources/js/pages/tournament/competition/final-fixture.tsx",
     "isDynamicEntry": true,
@@ -2342,11 +2353,11 @@
       "_match-fixture-item-CKZ2iRTz.js",
       "_info-BhFaG43b.js",
       "_page-header-DQitr-Tb.js",
-      "_fixture-lock-CSjV8yoz.js"
+      "_fixture-lock-e-pivt2b.js"
     ]
   },
   "resources/js/pages/tournament/competition/fixture-index.tsx": {
-    "file": "assets/fixture-index-vHPSsQ4A.js",
+    "file": "assets/fixture-index-HckZsWvm.js",
     "name": "fixture-index",
     "src": "resources/js/pages/tournament/competition/fixture-index.tsx",
     "isDynamicEntry": true,
@@ -2360,7 +2371,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/generate-fixtures.tsx": {
-    "file": "assets/generate-fixtures-BIP0YLHO.js",
+    "file": "assets/generate-fixtures-qTAUnXkg.js",
     "name": "generate-fixtures",
     "src": "resources/js/pages/tournament/competition/generate-fixtures.tsx",
     "isDynamicEntry": true,
@@ -2387,7 +2398,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/knockout-fixtures.tsx": {
-    "file": "assets/knockout-fixtures-CL9BCvZz.js",
+    "file": "assets/knockout-fixtures-BnL1WcgE.js",
     "name": "knockout-fixtures",
     "src": "resources/js/pages/tournament/competition/knockout-fixtures.tsx",
     "isDynamicEntry": true,
@@ -2396,13 +2407,13 @@
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
       "_notebook-pen-DOaMfA-1.js",
-      "_match-result-update-dialog-form-CqJp2E3M.js",
+      "_match-result-update-dialog-form-B4uy_eJG.js",
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js"
     ]
   },
   "resources/js/pages/tournament/competition/match-result-update.tsx": {
-    "file": "assets/match-result-update-DG3r7w36.js",
+    "file": "assets/match-result-update-BMU9HgAg.js",
     "name": "match-result-update",
     "src": "resources/js/pages/tournament/competition/match-result-update.tsx",
     "isDynamicEntry": true,
@@ -2411,13 +2422,13 @@
       "_compiler-runtime-BGETZSnf.js",
       "_utils-BNhDZxi-.js",
       "_notebook-pen-DOaMfA-1.js",
-      "_match-result-update-dialog-form-CqJp2E3M.js",
+      "_match-result-update-dialog-form-B4uy_eJG.js",
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js"
     ]
   },
   "resources/js/pages/tournament/competition/pool-builder.tsx": {
-    "file": "assets/pool-builder-glk6t_Kz.js",
+    "file": "assets/pool-builder-CmRsIlqf.js",
     "name": "pool-builder",
     "src": "resources/js/pages/tournament/competition/pool-builder.tsx",
     "isDynamicEntry": true,
@@ -2430,12 +2441,12 @@
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js",
       "_stateColors-xK_OaDAi.js",
-      "_unassigned-roster-card-Bi9fQVrY.js",
-      "_pool-lock-BzPFIetH.js"
+      "_unassigned-roster-card-j9Hld9sg.js",
+      "_pool-lock-Dw-7Ieen.js"
     ]
   },
   "resources/js/pages/tournament/competition/pool-index.tsx": {
-    "file": "assets/pool-index-0d5RtT30.js",
+    "file": "assets/pool-index-CvGJgWoh.js",
     "name": "pool-index",
     "src": "resources/js/pages/tournament/competition/pool-index.tsx",
     "isDynamicEntry": true,
@@ -2485,7 +2496,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/rosters/roster-review.tsx": {
-    "file": "assets/roster-review-DbKqwoIt.js",
+    "file": "assets/roster-review-D4B7hG6b.js",
     "name": "roster-review",
     "src": "resources/js/pages/tournament/competition/rosters/roster-review.tsx",
     "isDynamicEntry": true,
@@ -2498,7 +2509,7 @@
     ]
   },
   "resources/js/pages/tournament/competition/rosters/roster-signoff.tsx": {
-    "file": "assets/roster-signoff-BEv9oT30.js",
+    "file": "assets/roster-signoff-BYhO0aCl.js",
     "name": "roster-signoff",
     "src": "resources/js/pages/tournament/competition/rosters/roster-signoff.tsx",
     "isDynamicEntry": true,
@@ -2509,7 +2520,7 @@
       "_circle-check-big-DG7y_jLH.js",
       "_review-CqbltZ47.js",
       "resources/js/app.tsx",
-      "_processing-button-BktqWeNG.js"
+      "_processing-button-C4QztmaG.js"
     ]
   },
   "resources/js/pages/tournament/competition/rosters/roster-stats-bento.tsx": {
@@ -2566,7 +2577,7 @@
     "isDynamicEntry": true
   },
   "resources/js/pages/tournament/competition/tournament-competition-status.tsx": {
-    "file": "assets/tournament-competition-status-DhuYKCAo.js",
+    "file": "assets/tournament-competition-status-BJ41KkWn.js",
     "name": "tournament-competition-status",
     "src": "resources/js/pages/tournament/competition/tournament-competition-status.tsx",
     "isDynamicEntry": true,
@@ -2580,7 +2591,7 @@
     ]
   },
   "resources/js/pages/tournament/tc-old.tsx": {
-    "file": "assets/tc-old-BAygtbta.js",
+    "file": "assets/tc-old-CAou5wEn.js",
     "name": "tc-old",
     "src": "resources/js/pages/tournament/tc-old.tsx",
     "isDynamicEntry": true,
@@ -2589,16 +2600,16 @@
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
       "_calendar-BvY1557V.js",
-      "_createable-select-CWDTUq43.js",
+      "_createable-select-kqogSf7o.js",
       "_file-user-D1P5e91e.js",
       "_map-pin-DyUIdrCs.js",
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_searcable-select-BdU-G-n6.js",
-      "_form-select-C2vwRfBK.js",
-      "_form-checkbox-BaooTS5K.js",
+      "_searcable-select-CIu_2bbY.js",
+      "_form-select-DDexDM08.js",
+      "_form-checkbox-Bp1WXP5D.js",
       "resources/js/pages/tournament/add-venue-dialog.tsx",
       "resources/js/pages/tournament/annual-tournament.tsx"
     ]
@@ -2613,7 +2624,7 @@
     ]
   },
   "resources/js/pages/tournament/tournament-create.tsx": {
-    "file": "assets/tournament-create-UBOK59_A.js",
+    "file": "assets/tournament-create-C9ClQzWi.js",
     "name": "tournament-create",
     "src": "resources/js/pages/tournament/tournament-create.tsx",
     "isDynamicEntry": true,
@@ -2622,22 +2633,22 @@
       "_dist-CZHWOB4s.js",
       "_compiler-runtime-BGETZSnf.js",
       "_calendar-BvY1557V.js",
-      "_createable-select-CWDTUq43.js",
+      "_createable-select-kqogSf7o.js",
       "_file-user-D1P5e91e.js",
       "_map-pin-DyUIdrCs.js",
       "resources/js/app.tsx",
       "_page-header-DQitr-Tb.js",
       "_form-input-DwDHF-cZ.js",
       "_form-card-RwtMbNjb.js",
-      "_searcable-select-BdU-G-n6.js",
-      "_form-select-C2vwRfBK.js",
-      "_form-checkbox-BaooTS5K.js",
+      "_searcable-select-CIu_2bbY.js",
+      "_form-select-DDexDM08.js",
+      "_form-checkbox-Bp1WXP5D.js",
       "resources/js/pages/tournament/add-venue-dialog.tsx",
       "resources/js/pages/tournament/annual-tournament.tsx"
     ]
   },
   "resources/js/pages/tournament/tournament-index.tsx": {
-    "file": "assets/tournament-index-DvgWD0nV.js",
+    "file": "assets/tournament-index-DwS9h937.js",
     "name": "tournament-index",
     "src": "resources/js/pages/tournament/tournament-index.tsx",
     "isDynamicEntry": true,
@@ -2648,7 +2659,7 @@
       "_utils-BNhDZxi-.js",
       "_createLucideIcon-Pz103q52.js",
       "_arrow-right-CN-I0-52.js",
-      "_app-pagination-C5rl4pN6.js",
+      "_app-pagination-BXjFCtvV.js",
       "_map-pin-DyUIdrCs.js",
       "_plus-Bu7SQM-7.js",
       "resources/js/app.tsx",
@@ -2658,7 +2669,7 @@
     ]
   },
   "resources/js/pages/tournament/tournament-show.tsx": {
-    "file": "assets/tournament-show-CJHSWZwM.js",
+    "file": "assets/tournament-show-BBd2Jj6S.js",
     "name": "tournament-show",
     "src": "resources/js/pages/tournament/tournament-show.tsx",
     "isDynamicEntry": true,
@@ -2681,7 +2692,7 @@
     ]
   },
   "resources/js/pages/welcome.tsx": {
-    "file": "assets/welcome-DxSC7SZw.js",
+    "file": "assets/welcome-Wv5jltDm.js",
     "name": "welcome",
     "src": "resources/js/pages/welcome.tsx",
     "isDynamicEntry": true,

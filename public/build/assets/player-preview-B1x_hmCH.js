@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DUAcabCT.js";import{t}from"./compiler-runtime-BGETZSnf.js";var n=t(),r=e();function i(e){let t=(0,n.c)(1),i;return t[0]===Symbol.for(`react.memo_cache_sentinel`)?(i=(0,r.jsx)(r.Fragment,{}),t[0]=i):i=t[0],i}export{i as default};
