@@ -70,6 +70,20 @@ export default function RosterBuilder({ roster,
         );
     };
 
+    const deleteOfficial = (officialId: string) => {
+        router.delete(
+            (rosters.rosterofficials.destroy({
+                roster: roster.id,
+                rosterOfficial: officialId
+            }).url),
+
+            {
+                preserveScroll: true,
+                preserveState: true,
+            }
+        );
+    };
+
     const handleAddPlayerDialog = () => {
 
         get(create({ roster: roster.id }).url, {
@@ -319,7 +333,7 @@ export default function RosterBuilder({ roster,
                                         <div className="flex items-center gap-3">
 
 
-                                            <Button variant="destructive" onClick={() => deletePlayer(player.id)}>
+                                            <Button variant="destructive" onClick={() => deleteOfficial(player.id)}>
                                                 <X className="h-3" />
                                             </Button>
                                         </div>

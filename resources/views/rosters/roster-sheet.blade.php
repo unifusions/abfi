@@ -65,7 +65,9 @@
 
         }
 
-
+    .card:nth-child(2n) {
+            margin-right: 0;
+        }
 
         /* =========================
            HEADER
@@ -173,17 +175,17 @@
         }
 
         .field.team {
-            width: 21mm;
+            width: 29.5mm;
         }
 
         .field.position {
-            width: 15mm;
+            width: 7mm;
         }
 
         .value {
             margin-top: 1mm;
-            font-size: 5.8px;
-            line-height: 6px;
+            font-size: 8px;
+            line-height: 12px;
             font-weight: bold;
             color: #171b21;
             text-transform: uppercase;
@@ -203,17 +205,17 @@
         }
 
         .bottom-field.id {
-            width: 21mm;
+            /* width: 21mm; */
         }
 
         .bottom-field.issue {
-            width: 15mm;
+            /* width: 15mm; */
         }
 
         .bottom-value {
             margin-top: 1mm;
-            font-size: 5.5px;
-            line-height: 6px;
+            font-size: 8px;
+            line-height: 9px;
             font-weight: bold;
             color: #171b21;
         }
@@ -384,7 +386,8 @@
                     <div class="content">
 
                         <div class="label">
-                            {{ strtoupper($role) }}
+                            {{$holderType}}
+                            
                         </div>
 
                         <div class="name">
