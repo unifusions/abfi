@@ -14,12 +14,12 @@ export default function FormCard({ variant = "accent", icon: Icon, title, classN
     return (
         <div
 
-            className={cn('  space-y-6 relative  ', className,
+            className={cn('space-y-6 relative  ', className,
 
             )}>
 
             <div className="flex items-center gap-4">
-                <div className={cn("w-1 h-6",
+                <div className={cn("w-1 h-6  ",
                     {
                         'bg-accent': variant === "accent",
                         'bg-accent-secondary': variant === "accent-secondary"
@@ -35,7 +35,11 @@ export default function FormCard({ variant = "accent", icon: Icon, title, classN
                 <h2 className="font-headline font-bold text-xl uppercase tracking-wider">{title}</h2>
             </div>
 
-            <div className="bg-surface-container-low py-12 px-6 ">  {children}</div>
+            <div className="bg-surface-container-low py-12 px-6 "> 
+                
+                {children}
+
+            </div>
 
         </div>
     )

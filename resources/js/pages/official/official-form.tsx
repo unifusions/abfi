@@ -43,11 +43,11 @@ const OFFICIALOPTIONS = [{
     value: 'scorer'
 },
 {
-    label: 'Roster Manager',
+    label: 'Team Manager',
     value: 'manager'
 },
 {
-    label: 'Coach',
+    label: 'Team Coach',
     value: 'coach'
 },
 {
