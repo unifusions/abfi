@@ -17,7 +17,7 @@ class OfficialListResource extends JsonResource
             'name' => implode(' ', [$this->first_name, $this->middle_name, $this->last_name]),
             // 'media' => $this->hasMedia(MediaCollectionEnum::PROFILE)
             'profile_photo' => $this->getMediaUrl(MediaCollectionEnum::PROFILE),
-            'type' => $this->type . ' Official',
+            'type' => $this->type ,
             'age' => Carbon::parse($this->dob)->age,
             'association' => $this->organization?->name,
             'state' => $this->organization?->state?->name,
