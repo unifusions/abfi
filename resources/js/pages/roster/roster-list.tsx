@@ -62,7 +62,7 @@ export default function RosterList({ rosters }) {
                     })}
                 </TableBody>
             </TableContainer>
-            {/* <AppPagination paginationData={pagniationData} /> */}
+            <AppPagination paginationData={pagniationData} />
         </>
 
     )
