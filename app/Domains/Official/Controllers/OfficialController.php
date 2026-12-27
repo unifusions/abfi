@@ -112,6 +112,7 @@ class OfficialController extends Controller
     public function update(UpdateOfficialRequest $request, Official $official)
     {
         $official->update($request->validated());
+        $official->attachProfileMedia( $request->media_id);
         return redirect()->route('officials.index')->with([
             'success' => "Official {$official->official_code} has been updated successfully"
         ]);
