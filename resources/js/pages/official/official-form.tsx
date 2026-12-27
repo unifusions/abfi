@@ -70,6 +70,7 @@ export default function OfficialForm(
             : null);
     return (
         <form onSubmit={handleSubmit}>
+            {console.log(errors)}
             <div className="lg:col-span-9 md:col-span-6 space-y-6">
                 <FormCard
                     title="Personal Identity"
