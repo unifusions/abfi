@@ -36,9 +36,9 @@ class UpdateOfficialRequest extends FormRequest
             'marital_status' => ['required'],
             'type' => ['required'],
 
-            'account_bank_name' => ['required'],
-            'account_number' => ['required'],
-            'account_ifsc_code' => ['required']
+            'account_bank_name' => ['required_if:type,umpire,scorer', 'nullable'],
+            'account_number' => ['required_if:type,umpire,scorer','nullable'],
+            'account_ifsc_code' => ['required_if:type,umpire,scorer','nullable']
 
         ];
     }
