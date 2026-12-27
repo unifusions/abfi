@@ -70,10 +70,10 @@ class RosterReviewController extends Controller
 
 
 
-        if ($competition->submittedRosters()->count() === $competition->approvedRosters()->count()) {
-            $competition->phase = CompetitionPhaseEnum::VERIFICATION;
-            $competition->save();
-        }
+        // if ($competition->submittedRosters()->count() === $competition->approvedRosters()->count()) {
+        //     $competition->phase = CompetitionPhaseEnum::VERIFICATION;
+        //     $competition->save();
+        // }
 
         return redirect()->route('tournaments.show', $roster->competition->tournament)->with([
             'success' => "Roster {$roster->name} has been approved"
