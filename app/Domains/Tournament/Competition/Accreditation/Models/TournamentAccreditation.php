@@ -4,6 +4,7 @@ namespace App\Domains\Tournament\Competition\Accreditation\Models;
 
 use App\Domains\QrCode\Models\QrCode;
 use App\Domains\Tournament\Roster\Models\RosterOfficial;
+use App\Domains\Tournament\Roster\Models\RosterPlayer;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
@@ -35,6 +36,9 @@ class TournamentAccreditation extends Model{
         return $this->morphOne(QrCode::class, 'qrable');
     }
 
+    public function rosterPlayer(){
+        return $this->hasOne(RosterPlayer::class, 'id', 'roster_player_id');
+    }
     public function rosterOfficial() {
         return $this->hasOne(RosterOfficial::class,'id', 'roster_official_id' );
     }

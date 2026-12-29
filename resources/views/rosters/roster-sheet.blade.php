@@ -175,11 +175,11 @@
         }
 
         .field.team {
-            width: 29.5mm;
+            width: 25mm;
         }
 
         .field.position {
-            width: 7mm;
+            width: 11mm;
         }
 
         .value {
@@ -316,7 +316,7 @@
 
             </div>
             @foreach ($page as $accreditation)
-
+ 
                 @php
                     $snapshot = $accreditation->snapshot;
 
@@ -360,6 +360,10 @@
                     $qrPath = !empty($accreditation->qr_path)
                         ? storage_path('app/public/' . $accreditation->qr_path)
                         : null;
+
+
+$member = $snapshot['role'] === 'Player' ? $accreditation->rosterPlayer->player : $accreditation->rosterOfficial->official;
+      
                 @endphp
 
 
@@ -400,11 +404,11 @@
                             <div class="field team">
 
                                 <div class="label">
-                                    ASSOCIATION
+                                    FATHER's NAME
                                 </div>
 
                                 <div class="value">
-                                    {{ $association }}
+                                    {{ $member->father_name }}
                                 </div>
 
                             </div>
@@ -412,17 +416,19 @@
 
                             <div class="field position">
 
-                                <div class="label">
-                                    POSITION
+                                 <div class="label">
+                                   Date of Birth
                                 </div>
 
-                                <div class="value position-value">
-                                    {{ $position }}
+                                <div class="value">
+                                    {{ $member->dob->format('d/m/Y')}}
                                 </div>
 
                             </div>
 
                         </div>
+
+ 
 
 
                         <div class="bottom-row">
@@ -430,20 +436,26 @@
                             <div class="bottom-field id">
 
                                 <div class="label">
-                                    ID NUMBER
+                                   AADHAR NO
                                 </div>
 
                                 <div class="bottom-value">
-                                    {{ $accreditation->card_number }}
+                                   {{$member?->aadhar_no ? trim(chunk_split(preg_replace('/\D/', '', $member->aadhar_no), 4, ' ')) : 'NA';}}
+                                   
                                 </div>
 
                             </div>
 
 
                             <div class="bottom-field issue">
+<!-- 
+                                <div class="label">
+                                    ISSUANCE
+                                </div>
 
-
-
+                                <div class="bottom-value">
+                                    {{ $issuedDate }}
+                                </div> -->
 
                             </div>
 
